@@ -77,7 +77,7 @@ research licence.
 
 ### The package
 
-Download the `.deb` file from the Releases page and install it:
+Download the `.deb` file from the [Releases page](https://github.com/Jaro1910/add-mixer/releases) and install it:
 
 ```
 sudo apt install ./add-mixer_0.1.0_amd64.deb
