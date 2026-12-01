@@ -1,0 +1,210 @@
+[
+ {
+  "id": "light_flares",
+  "name": {
+   "en": "Light flashes and flares",
+   "pl": "Przebłyski i flary światła"
+  },
+  "group": "light"
+ },
+ {
+  "id": "light_rays",
+  "name": {
+   "en": "Light rays",
+   "pl": "Promienie światła"
+  },
+  "group": "light"
+ },
+ {
+  "id": "lens_flare",
+  "name": {
+   "en": "Lens flare",
+   "pl": "Soczewka"
+  },
+  "group": "light"
+ },
+ {
+  "id": "smoke",
+  "name": {
+   "en": "Smoke",
+   "pl": "Dym"
+  },
+  "group": "atmosphere"
+ },
+ {
+  "id": "embers",
+  "name": {
+   "en": "Embers",
+   "pl": "Ogniki"
+  },
+  "group": "particles"
+ },
+ {
+  "id": "rain",
+  "name": {
+   "en": "Rain",
+   "pl": "Deszcz"
+  },
+  "group": "weather"
+ },
+ {
+  "id": "snow",
+  "name": {
+   "en": "Snow",
+   "pl": "Śnieg"
+  },
+  "group": "weather"
+ },
+ {
+  "id": "falling_leaves",
+  "name": {
+   "en": "Falling leaves",
+   "pl": "Spadające liście"
+  },
+  "group": "nature"
+ },
+ {
+  "id": "bubbles",
+  "name": {
+   "en": "Bubbles",
+   "pl": "Bąbelki"
+  },
+  "group": "particles"
+ },
+ {
+  "id": "fog",
+  "name": {
+   "en": "Fog",
+   "pl": "Mgła"
+  },
+  "group": "atmosphere"
+ },
+ {
+  "id": "sparks",
+  "name": {
+   "en": "Sparks",
+   "pl": "Iskry"
+  },
+  "group": "particles"
+ },
+ {
+  "id": "edge_flames",
+  "name": {
+   "en": "Flames at the edge of the frame",
+   "pl": "Płomienie przy krawędzi kadru"
+  },
+  "group": "fire"
+ },
+ {
+  "id": "dust",
+  "name": {
+   "en": "Dust in the light",
+   "pl": "Kurz w świetle"
+  },
+  "group": "particles"
+ },
+ {
+  "id": "bokeh",
+  "name": {
+   "en": "Bokeh",
+   "pl": "Bokeh"
+  },
+  "group": "light"
+ },
+ {
+  "id": "sparkles",
+  "name": {
+   "en": "Sparkles",
+   "pl": "Migotanie gwiazdek"
+  },
+  "group": "light"
+ },
+ {
+  "id": "confetti",
+  "name": {
+   "en": "Confetti",
+   "pl": "Konfetti"
+  },
+  "group": "particles"
+ },
+ {
+  "id": "petals",
+  "name": {
+   "en": "Flower petals",
+   "pl": "Płatki kwiatów"
+  },
+  "group": "nature"
+ },
+ {
+  "id": "window_drops",
+  "name": {
+   "en": "Water drops on glass",
+   "pl": "Krople wody na szybie"
+  },
+  "group": "weather"
+ },
+ {
+  "id": "steam",
+  "name": {
+   "en": "Steam",
+   "pl": "Para"
+  },
+  "group": "atmosphere"
+ },
+ {
+  "id": "heat_haze",
+  "name": {
+   "en": "Heat haze",
+   "pl": "Fala ciepła"
+  },
+  "group": "atmosphere"
+ },
+ {
+  "id": "lightning",
+  "name": {
+   "en": "Lightning",
+   "pl": "Błyskawice"
+  },
+  "group": "weather"
+ },
+ {
+  "id": "film_grain",
+  "name": {
+   "en": "Film grain",
+   "pl": "Ziarno filmowe"
+  },
+  "group": "image"
+ },
+ {
+  "id": "pulsing_vignette",
+  "name": {
+   "en": "Pulsing vignette",
+   "pl": "Pulsująca winieta"
+  },
+  "group": "image"
+ },
+ {
+  "id": "light_sweep",
+  "name": {
+   "en": "Light sweep",
+   "pl": "Przesuwający się odblask"
+  },
+  "group": "light"
+ },
+ {
+  "id": "glitch",
+  "name": {
+   "en": "Glitch",
+   "pl": "Glitch"
+  },
+  "group": "image"
+ },
+ {
+  "id": "floating_hearts",
+  "name": {
+   "en": "Floating hearts",
+   "pl": "Unoszące się serduszka"
+  },
+  "group": "particles"
+ }
+]

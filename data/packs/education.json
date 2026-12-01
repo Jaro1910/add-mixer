@@ -1,0 +1,34 @@
+{
+ "id": "education",
+ "vocabulary": [
+  "course",
+  "lesson",
+  "skills",
+  "certificate",
+  "step by step",
+  "practice",
+  "mentor"
+ ],
+ "arguments": [
+  "what the participant will be able to do",
+  "programme, length and form from the product card",
+  "for whom: level",
+  "how to sign up, start date if in the card"
+ ],
+ "tone": "encouraging, clear, respectful",
+ "visual_style": "people learning, screen or notebook close-ups, bright calm setting",
+ "calls_to_action": [
+  "Sign up",
+  "See the programme",
+  "Start learning"
+ ],
+ "forbidden_promises": [
+  "guaranteed job, income or exam results",
+  "certificates or accreditations not in the product card",
+  "dates and prices not in the product card"
+ ],
+ "examples": [
+  "Twelve short lessons, each with one exercise. By the end you have built the thing yourself.",
+  "Learn in the evening, twenty minutes at a time. Start with the first lesson for free."
+ ]
+}

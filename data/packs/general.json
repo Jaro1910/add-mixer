@@ -1,0 +1,25 @@
+{
+ "id": "general",
+ "vocabulary": [],
+ "arguments": [
+  "what it is and what it is for",
+  "the most important features from the product card",
+  "for whom",
+  "how to get it"
+ ],
+ "tone": "clear, concrete, friendly",
+ "visual_style": "the product clearly visible, simple background, good light",
+ "calls_to_action": [
+  "Learn more",
+  "Order now",
+  "Contact us"
+ ],
+ "forbidden_promises": [
+  "anything not stated in the product card",
+  "superlatives without a source"
+ ],
+ "examples": [
+  "You need it to work the first time. This one does: set it up in a minute and get on with your day.",
+  "One thing, done well. See what is inside and decide for yourself."
+ ]
+}

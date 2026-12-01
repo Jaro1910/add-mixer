@@ -1,0 +1,108 @@
+{
+ "id": "muted_paper",
+ "name": {
+  "en": "Paper",
+  "pl": "Papier"
+ },
+ "category": "muted",
+ "photos": "slideshow",
+ "colors": {
+  "bg": "#f3ede4",
+  "bg2": "#e6dccd",
+  "ink": "#2b2622",
+  "accent": "#b5654a",
+  "on_accent": "#fff8f0"
+ },
+ "fonts": {
+  "head": "Fraunces Variable",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "{bg}",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 600,
+   "color": "{ink}",
+   "lineHeight": 1.1,
+   "letterSpacing": -0.01,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}f5",
+    "radius": 0.1,
+    "pad": [
+     0.7,
+     0.6
+    ],
+    "full": true,
+    "shadow": "0 0.2em 0.8em #0000002e"
+   },
+   "rule": {
+    "side": "top",
+    "color": "{accent}",
+    "size": 0.05,
+    "length": 1.5
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "color": "{ink}b3",
+    "size": 0.37,
+    "gap": 0.6,
+    "uppercase": true,
+    "letterSpacing": 0.14,
+    "lineHeight": 1.4
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.8,
+    "fontWeight": 700
+   }
+  },
+  "cta": {
+   "text": {
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "rule": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.14,
+     "pad": [
+      1.0,
+      0.55
+     ],
+     "full": false
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.35
+    },
+    "mark": {
+     "color": "{on_accent}"
+    }
+   }
+  },
+  "plain": {
+   "background": "linear-gradient(180deg, {bg}, {bg2})",
+   "text": {
+    "scale": 1.25,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "fashion",
+ "vocabulary": [
+  "cut",
+  "fabric",
+  "fit",
+  "collection",
+  "season",
+  "detail",
+  "outfit"
+ ],
+ "arguments": [
+  "how it looks and fits",
+  "material and workmanship",
+  "how to wear it, with what",
+  "limited collection or season"
+ ],
+ "tone": "confident, stylish, short sentences",
+ "visual_style": "model or flat lay, clean background, focus on fabric and cut, consistent colour palette",
+ "calls_to_action": [
+  "See the collection",
+  "Shop the look",
+  "Choose your size"
+ ],
+ "forbidden_promises": [
+  "materials or origin not stated in the product card",
+  "claims about sustainability without a source",
+  "invented discounts"
+ ],
+ "examples": [
+  "Soft cotton, a cut that sits right, five colours. Wear it to work, keep it on for the evening.",
+  "One jacket, three seasons. Light enough for spring, warm enough for October."
+ ]
+}

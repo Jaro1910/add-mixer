@@ -1,0 +1,104 @@
+{
+ "id": "tech_carbon",
+ "name": {
+  "en": "Carbon",
+  "pl": "Karbon"
+ },
+ "category": "tech",
+ "photos": "product_banner",
+ "colors": {
+  "bg": "#111214",
+  "bg2": "#1e2023",
+  "ink": "#f2f2f2",
+  "accent": "#ff5722",
+  "on_accent": "#111214"
+ },
+ "fonts": {
+  "head": "Oswald Variable",
+  "sub": "JetBrains Mono Variable"
+ },
+ "base": {
+  "background": "repeating-linear-gradient(45deg, {bg} 0 6px, {bg2} 6px 12px)",
+  "text": {
+   "shade": "{bg}",
+   "fontFamily": "{head}",
+   "fontWeight": 600,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.1,
+   "letterSpacing": 0.02,
+   "scale": 1.15,
+   "shadow": "0 0.02em 0.3em #00000080",
+   "rule": {
+    "side": "top",
+    "color": "{accent}",
+    "size": 0.12,
+    "length": 0.9
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{accent}",
+    "size": 0.32,
+    "gap": 0.5,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.3
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.08,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.3,
+    "shadow": "none"
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

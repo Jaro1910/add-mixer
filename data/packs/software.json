@@ -1,0 +1,34 @@
+{
+ "id": "software",
+ "vocabulary": [
+  "feature",
+  "dashboard",
+  "sync",
+  "update",
+  "free trial",
+  "platform",
+  "level"
+ ],
+ "arguments": [
+  "what task it makes easier or what the game is about",
+  "features from the product card",
+  "platforms and price model from the card",
+  "how to start"
+ ],
+ "tone": "modern, direct, benefit first",
+ "visual_style": "screen recordings or screenshots in a device frame, clean interface close-ups, brand colours",
+ "calls_to_action": [
+  "Download",
+  "Try it free",
+  "Play now"
+ ],
+ "forbidden_promises": [
+  "features, platforms or integrations not in the product card",
+  "'free' unless the product card says so",
+  "user numbers or ratings without a source"
+ ],
+ "examples": [
+  "Import your data in one click and see the first report a minute later.",
+  "Works offline, syncs when you are back. Try it for fourteen days without a card."
+ ]
+}

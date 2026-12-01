@@ -1,0 +1,227 @@
+{
+ "format": 1,
+ "id": "opinions_02",
+ "name": {
+  "en": "Three opinions",
+  "pl": "Trzy opinie"
+ },
+ "category": "opinions",
+ "ad_type": "video",
+ "scenes": [
+  {
+   "block": "quote",
+   "layout": "text_center",
+   "kind": "plain_card"
+  },
+  {
+   "block": "quote",
+   "layout": "text_center",
+   "kind": "plain_card"
+  },
+  {
+   "block": "quote",
+   "layout": "text_center",
+   "kind": "plain_card"
+  },
+  {
+   "block": "cta",
+   "layout": "text_center",
+   "kind": "product_photo"
+  }
+ ],
+ "transition": "cut",
+ "sound": "music_only",
+ "cards": [
+  {
+   "id": "sources",
+   "kind": "input",
+   "title": {
+    "en": "Sources",
+    "pl": "Źródła"
+   },
+   "fields": [
+    {
+     "id": "sources",
+     "type": "sources"
+    }
+   ]
+  },
+  {
+   "id": "product",
+   "kind": "task",
+   "task": "product",
+   "title": {
+    "en": "Product card",
+    "pl": "Karta produktu"
+   },
+   "requires": [
+    "sources"
+   ]
+  },
+  {
+   "id": "brief",
+   "kind": "input",
+   "title": {
+    "en": "Brief",
+    "pl": "Brief"
+   },
+   "requires": [
+    "product"
+   ],
+   "fields": [
+    {
+     "id": "sizes",
+     "type": "multiselect",
+     "options_from": "sizes",
+     "default": [
+      "1080x1920"
+     ],
+     "required": true,
+     "label": {
+      "en": "Ad sizes",
+      "pl": "Rozmiary reklamy"
+     }
+    },
+    {
+     "id": "language",
+     "type": "select",
+     "required": true,
+     "label": {
+      "en": "Language of the ad",
+      "pl": "Język reklamy"
+     },
+     "options_from": "languages"
+    },
+    {
+     "id": "industry",
+     "type": "select",
+     "options_from": "industries",
+     "default": "{product.category}",
+     "required": true,
+     "label": {
+      "en": "Industry (loads the thematic pack)",
+      "pl": "Branża (wczytuje pakiet tematyczny)"
+     }
+    },
+    {
+     "id": "brand",
+     "type": "select",
+     "options_from": "brand_kits",
+     "label": {
+      "en": "Brand kit (optional)",
+      "pl": "Zestaw marki (opcjonalnie)"
+     }
+    },
+    {
+     "id": "voice",
+     "type": "select",
+     "options_from": "voices",
+     "label": {
+      "en": "Voice (optional)",
+      "pl": "Głos (opcjonalnie)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "script",
+   "kind": "task",
+   "task": "script",
+   "title": {
+    "en": "Script",
+    "pl": "Scenariusz"
+   },
+   "requires": [
+    "product",
+    "brief"
+   ]
+  },
+  {
+   "id": "materials",
+   "kind": "task",
+   "task": "materials",
+   "title": {
+    "en": "Scene materials",
+    "pl": "Materiały scen"
+   },
+   "requires": [
+    "script",
+    "product"
+   ]
+  },
+  {
+   "id": "images",
+   "kind": "task",
+   "task": "scene_images",
+   "title": {
+    "en": "Scene images",
+    "pl": "Obrazy scen"
+   },
+   "requires": [
+    "script",
+    "brief",
+    "materials"
+   ]
+  },
+  {
+   "id": "music",
+   "kind": "task",
+   "task": "music",
+   "title": {
+    "en": "Music",
+    "pl": "Muzyka"
+   },
+   "requires": [
+    "script",
+    "brief"
+   ]
+  },
+  {
+   "id": "editor",
+   "kind": "editor",
+   "title": {
+    "en": "Editing",
+    "pl": "Montaż"
+   },
+   "requires": [
+    "script",
+    "brief",
+    "images",
+    "music"
+   ]
+  },
+  {
+   "id": "preview",
+   "kind": "export",
+   "title": {
+    "en": "Preview",
+    "pl": "Podgląd"
+   },
+   "requires": [
+    "editor",
+    "brief"
+   ],
+   "params": {
+    "output": "video",
+    "quality": "preview"
+   }
+  },
+  {
+   "id": "final",
+   "kind": "export",
+   "title": {
+    "en": "Final",
+    "pl": "Finał"
+   },
+   "requires": [
+    "editor",
+    "brief",
+    "preview"
+   ],
+   "params": {
+    "output": "video",
+    "quality": "final"
+   }
+  }
+ ]
+}

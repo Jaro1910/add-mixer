@@ -1,0 +1,108 @@
+{
+ "id": "holiday_blackfriday",
+ "name": {
+  "en": "Black Friday",
+  "pl": "Black Friday"
+ },
+ "category": "holiday",
+ "photos": "promotion",
+ "colors": {
+  "bg": "#000000",
+  "bg2": "#1a1a1a",
+  "ink": "#ffffff",
+  "accent": "#ffe600",
+  "on_accent": "#000000"
+ },
+ "fonts": {
+  "head": "Anton",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg2}, {bg})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.2,
+   "scale": 1.35,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}",
+    "bleed": true,
+    "pad": [
+     0,
+     0.4
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 800,
+    "color": "{accent}",
+    "size": 0.3,
+    "gap": 0.3,
+    "lineHeight": 1.3,
+    "uppercase": true,
+    "letterSpacing": 0.1
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "{on_accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.9,
+    "color": "{on_accent}",
+    "plate": {
+     "fill": "{accent}"
+    },
+    "sub": {
+     "color": "{on_accent}"
+    },
+    "mark": {
+     "fill": null,
+     "color": "{on_accent}"
+    }
+   }
+  },
+  "cta": {
+   "text": {
+    "color": "{on_accent}",
+    "plate": {
+     "fill": "{accent}",
+     "bleed": false,
+     "pad": [
+      0.7,
+      0.3
+     ]
+    },
+    "sub": {
+     "color": "{on_accent}"
+    },
+    "mark": {
+     "fill": "{bg}",
+     "color": "{accent}"
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.7,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

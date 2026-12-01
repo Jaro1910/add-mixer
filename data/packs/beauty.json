@@ -1,0 +1,34 @@
+{
+ "id": "beauty",
+ "vocabulary": [
+  "skin",
+  "texture",
+  "routine",
+  "formula",
+  "scent",
+  "finish",
+  "care"
+ ],
+ "arguments": [
+  "what it does in the daily routine",
+  "ingredients named in the product card",
+  "how it feels on the skin",
+  "for whom: skin or hair type"
+ ],
+ "tone": "gentle, precise, no exaggeration",
+ "visual_style": "soft light, product on a clean surface, texture swatches, calm pastel or neutral colours",
+ "calls_to_action": [
+  "Add to your routine",
+  "Discover the formula",
+  "Order now"
+ ],
+ "forbidden_promises": [
+  "medical claims (heals, treats, removes wrinkles) unless in the product card",
+  "'clinically proven' or 'dermatologist recommended' without a source",
+  "before/after promises with numbers that are not in the product card"
+ ],
+ "examples": [
+  "A light cream that sinks in within seconds and leaves no film. Morning routine: done.",
+  "Fragrance-free, twelve ingredients, all of them on the label."
+ ]
+}

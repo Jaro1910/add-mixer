@@ -1,0 +1,29 @@
+# Models run by Strata (https://github.com/Niko1221/Strata), roles LLM and Vision.
+# Strata and its models are installed by Strata's own setup. Every configuration file it made
+# (strata-*.json) becomes one entry in the model list. Its cards are chosen in the Models screen;
+# until the user chooses, they are the ones named in that file ("gpu").
+# The module starts the configuration when the model is needed and stops it when its cards are needed
+# for another model.
+id: strata
+name: "Strata"
+version: 1.0.0
+roles: [llm, vision]
+environment:
+  python: "3.12"      # the adapter uses only the standard library, so it runs on the core's interpreter
+  packages: []
+weights: []
+variants:
+  folder: "~/Strata"
+  pattern: "strata-*.json"
+  exclude: ["*.shared-settings.json", "*-back.json"]
+  name_key: model_name
+  gpus_key: gpu
+start:
+  command: ["{python}", "{module_dir}/server.py", "--port", "{port}", "--id", "strata",
+            "--strata-dir", "{variant_folder}", "--config", "{variant}"]
+  startup_timeout_s: 30
+test:
+  role: llm
+  params: {instruction: "Reply with one short sentence: what is a bicycle?", expected_tokens: 40}
+capabilities: {schema: true}
+prompt_profile: {style: description, language: en}

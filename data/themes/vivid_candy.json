@@ -1,0 +1,98 @@
+{
+ "id": "vivid_candy",
+ "name": {
+  "en": "Candy",
+  "pl": "Cukierek"
+ },
+ "category": "vivid",
+ "photos": "opinions",
+ "colors": {
+  "bg": "#ff7ac6",
+  "bg2": "#7af0ff",
+  "ink": "#2a1040",
+  "accent": "#fff06b",
+  "on_accent": "#2a1040"
+ },
+ "fonts": {
+  "head": "Outfit Variable",
+  "sub": "Outfit Variable"
+ },
+ "base": {
+  "background": "linear-gradient(135deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 800,
+   "color": "{ink}",
+   "lineHeight": 1.08,
+   "shadow": "none",
+   "scale": 0.95,
+   "plate": {
+    "fill": "#ffffff",
+    "border": "0.08em solid {ink}",
+    "radius": 0.35,
+    "pad": [
+     0.7,
+     0.5
+    ],
+    "shadow": "0.16em 0.16em 0 {ink}"
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "color": "{ink}",
+    "size": 0.5,
+    "gap": 0.45,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "{ink}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.9,
+    "plate": {
+     "fill": "{accent}"
+    },
+    "mark": {
+     "fill": null,
+     "color": "{ink}"
+    }
+   }
+  },
+  "cta": {
+   "text": {
+    "scale": 0.85,
+    "plate": {
+     "fill": "{bg}",
+     "radius": 1.2,
+     "pad": [
+      1.0,
+      0.45
+     ]
+    },
+    "sub": {
+     "gap": 0.2
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.15
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

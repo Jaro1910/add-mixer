@@ -1,0 +1,97 @@
+{
+ "id": "nature_water",
+ "name": {
+  "en": "Water",
+  "pl": "Woda"
+ },
+ "category": "nature",
+ "photos": "event",
+ "colors": {
+  "bg": "#0d3b4f",
+  "bg2": "#1c7a8c",
+  "ink": "#f1fbff",
+  "accent": "#7fe3d4",
+  "on_accent": "#0d3b4f"
+ },
+ "fonts": {
+  "head": "Outfit Variable",
+  "sub": "Outfit Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg2}, {bg})",
+  "scrim": "linear-gradient(to top, {bg}e6 0%, {bg}73 45%, {bg}59 100%)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 500,
+   "color": "{ink}",
+   "lineHeight": 1.1,
+   "letterSpacing": -0.01,
+   "scale": 1.1,
+   "shadow": "0 0.02em 0.3em {bg}",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 300,
+    "color": "{ink}",
+    "size": 0.52,
+    "gap": 0.45,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.1,
+    "fontWeight": 700
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 1.3,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.25
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

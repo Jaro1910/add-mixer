@@ -1,0 +1,82 @@
+{
+ "id": "neon_sign",
+ "name": {
+  "en": "Sign",
+  "pl": "Szyld"
+ },
+ "category": "neon",
+ "photos": "local_business",
+ "colors": {
+  "bg": "#0d0706",
+  "bg2": "#3b0f0a",
+  "ink": "#fff6ee",
+  "accent": "#ff5e3a",
+  "on_accent": "#0d0706"
+ },
+ "fonts": {
+  "head": "Caveat Variable",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "radial-gradient(circle at 50% 40%, {bg2}, {bg} 70%)",
+  "scrim": "{bg}99",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 700,
+   "color": "{ink}",
+   "lineHeight": 1.0,
+   "scale": 1.55,
+   "shadow": "0 0 0.08em {ink}, 0 0 0.3em {accent}, 0 0 0.8em {accent}",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "color": "{ink}",
+    "size": 0.26,
+    "gap": 0.5,
+    "lineHeight": 1.3,
+    "uppercase": true,
+    "letterSpacing": 0.3
+   },
+   "mark": {
+    "color": "#ffd23f"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.6
+   }
+  },
+  "cta": {
+   "text": {
+    "scale": 1.1,
+    "plate": {
+     "fill": "transparent",
+     "border": "0.06em solid {accent}",
+     "radius": 0.5,
+     "pad": [
+      0.8,
+      0.3
+     ],
+     "shadow": "0 0 0.5em {accent}, inset 0 0 0.5em {accent}"
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.8
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

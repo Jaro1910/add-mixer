@@ -1,0 +1,16 @@
+{
+ "id": "benefits",
+ "kind": "scene",
+ "name": {
+  "en": "List of benefits",
+  "pl": "Lista korzyści"
+ },
+ "recipe": "Two or three features from the product card, told as benefits.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

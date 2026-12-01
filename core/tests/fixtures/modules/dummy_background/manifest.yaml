@@ -1,0 +1,20 @@
+# Test module (atrapa). Loads no model; see ../_dummy_common/server.py.
+id: dummy_background
+name: "Dummy background removal"
+version: 0.1.0
+roles: [background_removal]
+environment:
+  python: "3.12"        # stage 1: runs on the core's interpreter, standard library only
+  packages: []
+weights: []
+requirements:
+  vram_mb: 1500       # simulated, so the GPU manager has something to schedule
+  disk_mb: 0
+questions: []
+start:
+  command: ["{python}", "{module_dir}/../_dummy_common/server.py", "--id", "dummy_background", "--roles", "background_removal", "--port", "{port}"]
+test: null   # needs an input file; covered by the demo flow
+capabilities: {}
+prompt_profile:
+  style: description
+  language: en

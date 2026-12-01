@@ -1,0 +1,33 @@
+{
+ "id": "pets",
+ "vocabulary": [
+  "bowl",
+  "walk",
+  "coat",
+  "treat",
+  "comfort",
+  "breed",
+  "care"
+ ],
+ "arguments": [
+  "what it gives the animal",
+  "composition or materials from the product card",
+  "for which animals: species, size, age",
+  "convenience for the owner"
+ ],
+ "tone": "affectionate, practical",
+ "visual_style": "the animal with the product, home or outdoor, natural light, eye-level shots",
+ "calls_to_action": [
+  "Treat your pet",
+  "Order now",
+  "Check the composition"
+ ],
+ "forbidden_promises": [
+  "veterinary or health claims unless in the product card",
+  "composition details not in the product card"
+ ],
+ "examples": [
+  "Chicken first on the list, no added sugar. A bowl they finish.",
+  "A bed that survives the washing machine. And the puppy."
+ ]
+}

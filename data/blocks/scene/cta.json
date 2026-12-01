@@ -1,0 +1,16 @@
+{
+ "id": "cta",
+ "kind": "scene",
+ "name": {
+  "en": "Call to action",
+  "pl": "Wezwanie do działania"
+ },
+ "recipe": "What to do next, with the price if the card has one.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

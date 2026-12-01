@@ -1,0 +1,34 @@
+{
+ "id": "kids",
+ "vocabulary": [
+  "play",
+  "safe",
+  "learn",
+  "colourful",
+  "age",
+  "imagination",
+  "together"
+ ],
+ "arguments": [
+  "what the child does with it",
+  "age range and materials from the product card",
+  "what it develops",
+  "ease for parents"
+ ],
+ "tone": "warm, addressed to parents, simple",
+ "visual_style": "bright colours, child's hands or play scene, soft light, tidy background",
+ "calls_to_action": [
+  "See the set",
+  "Order now",
+  "Check the age range"
+ ],
+ "forbidden_promises": [
+  "safety certificates or age ranges not in the product card",
+  "developmental or educational results promised as certain",
+  "addressing children directly with pressure to buy"
+ ],
+ "examples": [
+  "Rounded edges, washable cover, nothing small to swallow. Made for ages three and up.",
+  "Twenty minutes of quiet building. Then they ask for another one."
+ ]
+}

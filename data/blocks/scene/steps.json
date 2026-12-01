@@ -1,0 +1,16 @@
+{
+ "id": "steps",
+ "kind": "scene",
+ "name": {
+  "en": "Steps",
+  "pl": "Kroki"
+ },
+ "recipe": "How it works or how to use it in at most three steps, only steps the product card supports.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

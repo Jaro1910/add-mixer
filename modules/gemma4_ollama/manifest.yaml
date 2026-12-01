@@ -1,0 +1,44 @@
+# Gemma 4 31B served by Ollama: one model for the roles LLM and Vision.
+# Ollama itself must be installed. The installer pulls the model only when it is not in the Ollama folder yet.
+id: gemma4_ollama
+name: "Gemma 4 31B (Ollama)"
+version: 1.0.0
+roles: [llm, vision]
+environment:
+  python: "3.12"      # the adapter uses only the standard library, so it runs on the core's interpreter
+  packages: []
+weights: []
+license:
+  name: Apache-2.0
+  url: https://huggingface.co/google/gemma-4-31b-it
+  commercial_use: true
+requirements:
+  gpus: [23000, 16000]   # Q8 file is 34 GB: split over two cards
+  disk_mb: 34000
+questions:
+  - id: model
+    type: text
+    default: "gemma4:31b-it-q8_0"
+    label: {en: "Ollama model name", pl: "Nazwa modelu w Ollamie"}
+  - id: models_dir
+    type: path
+    optional: true
+    label: {en: "Ollama model folder (empty = Ollama's default)", pl: "Folder modeli Ollamy (puste = domyślny)"}
+  - id: ollama
+    type: text
+    default: "ollama"
+    label: {en: "Ollama program", pl: "Program Ollama"}
+prepare:
+  command: ["{python}", "{module_dir}/../_common/ollama_pull.py", "--model", "{answers[model]}",
+            "--models-dir", "{answers[models_dir]}", "--ollama", "{answers[ollama]}"]
+start:
+  # Sampling as recommended on the model card.
+  command: ["{python}", "{module_dir}/../_common/ollama_server.py", "--port", "{port}", "--id", "gemma4_ollama",
+            "--roles", "llm,vision", "--model", "{answers[model]}", "--models-dir", "{answers[models_dir]}",
+            "--ollama", "{answers[ollama]}", "--temperature", "1.0", "--top-p", "0.95", "--top-k", "64"]
+  startup_timeout_s: 60
+test:
+  role: llm
+  params: {instruction: "Reply with one short sentence: what is a bicycle?", expected_tokens: 40}
+capabilities: {schema: true}
+prompt_profile: {style: description, language: en}

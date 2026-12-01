@@ -1,0 +1,105 @@
+{
+ "id": "craft_linen",
+ "name": {
+  "en": "Linen",
+  "pl": "Len"
+ },
+ "category": "craft",
+ "photos": "slideshow",
+ "colors": {
+  "bg": "#e8e2d6",
+  "bg2": "#d9d1c0",
+  "ink": "#3a3a34",
+  "accent": "#7a8b69",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Fraunces Variable",
+  "sub": "Dancing Script Variable"
+ },
+ "base": {
+  "background": "repeating-linear-gradient(0deg, #00000008 0 2px, transparent 2px 5px), repeating-linear-gradient(90deg, #00000008 0 2px, transparent 2px 5px), linear-gradient(180deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 500,
+   "color": "{ink}",
+   "lineHeight": 1.1,
+   "scale": 1.0,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}eb",
+    "radius": 0.08,
+    "pad": [
+     0.8,
+     0.55
+    ],
+    "border": "1px solid {ink}40"
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{accent}",
+    "size": 0.7,
+    "gap": 0.1,
+    "lineHeight": 1.1
+   },
+   "mark": {
+    "underline": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.0,
+    "fontWeight": 700
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.2,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.3,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

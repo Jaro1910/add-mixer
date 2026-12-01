@@ -1,0 +1,114 @@
+{
+ "id": "food_street",
+ "name": {
+  "en": "Street food",
+  "pl": "Street food"
+ },
+ "category": "food",
+ "photos": "promotion",
+ "colors": {
+  "bg": "#121212",
+  "bg2": "#262626",
+  "ink": "#ffffff",
+  "accent": "#ffb000",
+  "on_accent": "#121212"
+ },
+ "fonts": {
+  "head": "Anton",
+  "sub": "Space Grotesk Variable"
+ },
+ "base": {
+  "background": "repeating-linear-gradient(135deg, {bg} 0 40px, {bg2} 40px 80px)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{on_accent}",
+   "uppercase": true,
+   "lineHeight": 1.22,
+   "scale": 1.2,
+   "shadow": "none",
+   "plate": {
+    "fill": "{accent}",
+    "pad": [
+     0.4,
+     0.22
+    ],
+    "shadow": "0.12em 0.12em 0 {bg}"
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{on_accent}",
+    "size": 0.36,
+    "gap": 0.3,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "fill": "{bg}",
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "hook": {
+   "text": {
+    "color": "{accent}",
+    "plate": {
+     "fill": "{bg}",
+     "shadow": "0.12em 0.12em 0 {accent}"
+    },
+    "sub": {
+     "color": "{ink}"
+    },
+    "mark": {
+     "fill": "{accent}",
+     "color": "{bg}"
+    }
+   }
+  },
+  "price": {
+   "text": {
+    "scale": 2.5
+   }
+  },
+  "cta": {
+   "text": {
+    "color": "{ink}",
+    "plate": {
+     "fill": "#d62828",
+     "pad": [
+      0.7,
+      0.3
+     ]
+    },
+    "sub": {
+     "color": "{ink}"
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.5,
+    "color": "{accent}",
+    "plate": null,
+    "sub": {
+     "color": "{ink}"
+    },
+    "mark": {
+     "fill": "{accent}",
+     "color": "{bg}"
+    }
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "craft_market",
+ "name": {
+  "en": "Market",
+  "pl": "Jarmark"
+ },
+ "category": "craft",
+ "photos": "local_business",
+ "colors": {
+  "bg": "#fdf6ec",
+  "bg2": "#f4e3c8",
+  "ink": "#2d2a26",
+  "accent": "#d97706",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "DM Serif Display",
+  "sub": "Caveat Variable"
+ },
+ "base": {
+  "background": "repeating-linear-gradient(90deg, {bg} 0 80px, {bg2} 80px 160px)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{bg}",
+   "lineHeight": 1.08,
+   "shadow": "none",
+   "scale": 1.05,
+   "plate": {
+    "fill": "{ink}",
+    "bleed": true,
+    "pad": [
+     0,
+     0.45
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{accent}",
+    "size": 0.72,
+    "gap": 0.1,
+    "lineHeight": 1.1
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.0,
+    "plate": {
+     "fill": "{accent}"
+    },
+    "sub": {
+     "color": "{bg}"
+    },
+    "mark": {
+     "color": "{bg}"
+    }
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.2,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.3,
+    "color": "{ink}",
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

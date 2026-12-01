@@ -1,0 +1,16 @@
+{
+ "id": "hook",
+ "kind": "scene",
+ "name": {
+  "en": "Hook",
+  "pl": "Haczyk"
+ },
+ "recipe": "One short line that names the viewer's need or the product's most striking fact.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

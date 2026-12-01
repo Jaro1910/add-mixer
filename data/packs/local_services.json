@@ -1,0 +1,34 @@
+{
+ "id": "local_services",
+ "vocabulary": [
+  "appointment",
+  "nearby",
+  "experience",
+  "opening hours",
+  "free quote",
+  "team",
+  "on site"
+ ],
+ "arguments": [
+  "what service and for whom",
+  "location, hours and contact from the product card",
+  "experience and scope only as stated in the card",
+  "how to book"
+ ],
+ "tone": "trustworthy, neighbourly, concrete",
+ "visual_style": "the place, the team at work, real surroundings, readable contact details",
+ "calls_to_action": [
+  "Call us",
+  "Book a visit",
+  "Ask for a quote"
+ ],
+ "forbidden_promises": [
+  "prices, hours or addresses not in the product card",
+  "'the best in town' without a source",
+  "guaranteed results"
+ ],
+ "examples": [
+  "We come the same day, name the price before we start and clean up after ourselves.",
+  "Open until eight, five minutes from the market square. Book a time that suits you."
+ ]
+}

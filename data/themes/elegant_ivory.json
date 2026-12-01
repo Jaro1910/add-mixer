@@ -1,0 +1,124 @@
+{
+ "id": "elegant_ivory",
+ "name": {
+  "en": "Ivory",
+  "pl": "Kość słoniowa"
+ },
+ "category": "elegant",
+ "photos": "brand_story",
+ "colors": {
+  "bg": "#faf6ef",
+  "bg2": "#efe6d6",
+  "ink": "#1f1b16",
+  "accent": "#a8843f",
+  "on_accent": "#faf6ef"
+ },
+ "fonts": {
+  "head": "DM Serif Display",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg}, {bg2})",
+  "frame": {
+   "color": "{accent}",
+   "width": 0.002,
+   "margin": 0.04
+  },
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "lineHeight": 1.1,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}eb",
+    "bleed": true,
+    "pad": [
+     0,
+     0.6
+    ]
+   },
+   "rule": {
+    "side": "top",
+    "color": "{accent}",
+    "size": 0.025,
+    "length": 1.4
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{ink}b3",
+    "size": 0.32,
+    "gap": 0.7,
+    "lineHeight": 1.5,
+    "uppercase": true,
+    "letterSpacing": 0.3
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.9
+   }
+  },
+  "quote": {
+   "text": {
+    "italic": true
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.5,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{ink}",
+     "radius": 0,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    },
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "uppercase": true,
+    "letterSpacing": 0.24
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.2,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

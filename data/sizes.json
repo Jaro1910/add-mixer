@@ -1,0 +1,15 @@
+[
+  {"id": "1080x1920", "width": 1080, "height": 1920, "ratio": "9:16", "image": true, "video": true},
+  {"id": "1080x1350", "width": 1080, "height": 1350, "ratio": "4:5", "image": true, "video": true},
+  {"id": "1080x1080", "width": 1080, "height": 1080, "ratio": "1:1", "image": true, "video": true},
+  {"id": "1920x1080", "width": 1920, "height": 1080, "ratio": "16:9", "image": true, "video": true},
+  {"id": "1200x628", "width": 1200, "height": 628, "ratio": "1.91:1", "image": true, "video": false},
+  {"id": "1000x1500", "width": 1000, "height": 1500, "ratio": "2:3", "image": true, "video": false},
+  {"id": "300x250", "width": 300, "height": 250, "ratio": null, "image": true, "video": false, "banner": true},
+  {"id": "336x280", "width": 336, "height": 280, "ratio": null, "image": true, "video": false, "banner": true},
+  {"id": "300x600", "width": 300, "height": 600, "ratio": null, "image": true, "video": false, "banner": true},
+  {"id": "160x600", "width": 160, "height": 600, "ratio": null, "image": true, "video": false, "banner": true},
+  {"id": "728x90", "width": 728, "height": 90, "ratio": null, "image": true, "video": false, "banner": true},
+  {"id": "970x250", "width": 970, "height": 250, "ratio": null, "image": true, "video": false, "banner": true},
+  {"id": "320x50", "width": 320, "height": 50, "ratio": null, "image": true, "video": false, "banner": true}
+]

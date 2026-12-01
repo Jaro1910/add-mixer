@@ -1,0 +1,106 @@
+{
+ "id": "indie_cozy",
+ "name": {
+  "en": "Cozy",
+  "pl": "Przytulny"
+ },
+ "category": "indie",
+ "photos": "own_recording",
+ "colors": {
+  "bg": "#f6e7d0",
+  "bg2": "#f2c6a0",
+  "ink": "#5b3a29",
+  "accent": "#e07a5f",
+  "on_accent": "#fff8ee"
+ },
+ "fonts": {
+  "head": "Fredoka Variable",
+  "sub": "Caveat Variable"
+ },
+ "base": {
+  "background": "linear-gradient(170deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 600,
+   "color": "{ink}",
+   "lineHeight": 1.1,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}f5",
+    "border": "0.07em solid {ink}",
+    "radius": 0.5,
+    "pad": [
+     0.8,
+     0.5
+    ],
+    "shadow": "0 0.16em 0 {ink}"
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{accent}",
+    "size": 0.72,
+    "gap": 0.15,
+    "lineHeight": 1.1
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.9
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.5,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0,
+     "border": "0.07em solid {ink}",
+     "shadow": "0 0.16em 0 {ink}"
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.2,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

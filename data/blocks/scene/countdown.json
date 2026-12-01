@@ -1,0 +1,16 @@
+{
+ "id": "countdown",
+ "kind": "scene",
+ "name": {
+  "en": "Countdown",
+  "pl": "Odliczanie"
+ },
+ "recipe": "Announce the date or deadline from the product card; if there is none, say that it is available now.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "home",
+ "vocabulary": [
+  "cosy",
+  "space",
+  "practical",
+  "durable",
+  "easy to clean",
+  "design",
+  "season"
+ ],
+ "arguments": [
+  "what problem at home it solves",
+  "dimensions and materials from the product card",
+  "how it looks in a room or garden",
+  "ease of assembly and care"
+ ],
+ "tone": "friendly, practical",
+ "visual_style": "the product in a real interior or garden, daylight, uncluttered frame",
+ "calls_to_action": [
+  "See it at home",
+  "Order with delivery",
+  "Check dimensions"
+ ],
+ "forbidden_promises": [
+  "dimensions, load limits or materials not in the product card",
+  "warranty terms not in the product card"
+ ],
+ "examples": [
+  "Fits a small balcony, folds flat for winter. Two chairs and a table in one box.",
+  "Wipe it once and it is clean. A worktop made for kitchens that are actually used."
+ ]
+}

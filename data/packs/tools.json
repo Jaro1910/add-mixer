@@ -1,0 +1,34 @@
+{
+ "id": "tools",
+ "vocabulary": [
+  "power",
+  "torque",
+  "durable",
+  "precise",
+  "battery",
+  "job",
+  "kit"
+ ],
+ "arguments": [
+  "what job it does and how fast",
+  "technical parameters from the product card",
+  "durability and what is in the set",
+  "for professionals or for home use"
+ ],
+ "tone": "direct, technical, no fluff",
+ "visual_style": "the tool at work, close-ups of key parts, workshop or building site, strong contrast",
+ "calls_to_action": [
+  "Check the specification",
+  "Order now",
+  "See the set"
+ ],
+ "forbidden_promises": [
+  "technical parameters not in the product card",
+  "safety or certification claims without a source",
+  "comparisons with named competitors"
+ ],
+ "examples": [
+  "Drills through brick without stalling. Two batteries in the case, so the job does not wait.",
+  "Built for a full shift: metal gearbox, rubber grip, three-year warranty."
+ ]
+}

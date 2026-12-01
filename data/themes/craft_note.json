@@ -1,0 +1,84 @@
+{
+ "id": "craft_note",
+ "name": {
+  "en": "Note",
+  "pl": "Notatka"
+ },
+ "category": "craft",
+ "photos": "guide",
+ "colors": {
+  "bg": "#f3efe6",
+  "bg2": "#e4dccb",
+  "ink": "#2b2b2b",
+  "accent": "#e4572e",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Caveat Variable",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 700,
+   "color": "{ink}",
+   "lineHeight": 1.0,
+   "scale": 1.5,
+   "shadow": "none",
+   "plate": {
+    "fill": "#fff3a3",
+    "radius": 0.03,
+    "pad": [
+     0.6,
+     0.45
+    ],
+    "shadow": "0.06em 0.12em 0.3em #00000059"
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{ink}b3",
+    "size": 0.26,
+    "gap": 0.4,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "underline": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.4,
+    "plate": {
+     "fill": "#ffc9de"
+    }
+   }
+  },
+  "cta": {
+   "text": {
+    "plate": {
+     "fill": "#b8f2c9"
+    },
+    "scale": 1.3
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.8
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "product",
+ "kind": "scene",
+ "name": {
+  "en": "Product shot",
+  "pl": "Ujęcie produktu"
+ },
+ "recipe": "Show the product: what it is and what it is for.",
+ "slots": [
+  "product_card",
+  "product_photo"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

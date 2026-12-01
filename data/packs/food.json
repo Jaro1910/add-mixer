@@ -1,0 +1,34 @@
+{
+ "id": "food",
+ "vocabulary": [
+  "fresh",
+  "crispy",
+  "homemade",
+  "seasonal",
+  "aroma",
+  "recipe",
+  "ingredients"
+ ],
+ "arguments": [
+  "taste and freshness",
+  "origin and quality of ingredients",
+  "convenience: ready fast, delivered",
+  "occasion: breakfast, family dinner, party"
+ ],
+ "tone": "warm, appetising, concrete; describe taste and texture instead of praising",
+ "visual_style": "close-ups of the food, natural light, steam and texture visible, simple table setting",
+ "calls_to_action": [
+  "Order today",
+  "Try it",
+  "Find it in store"
+ ],
+ "forbidden_promises": [
+  "health or medical claims (cures, prevents, slimming) unless stated in the product card",
+  "'the best' or 'number one' without a source",
+  "nutrition values that are not in the product card"
+ ],
+ "examples": [
+  "Crisp crust, soft inside, baked this morning. Still warm when it reaches your door.",
+  "Three ingredients, no shortcuts. Taste the tomato before anything else."
+ ]
+}

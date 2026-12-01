@@ -1,0 +1,106 @@
+{
+ "id": "food_chalk",
+ "name": {
+  "en": "Chalkboard",
+  "pl": "Tablica"
+ },
+ "category": "food",
+ "photos": "local_business",
+ "colors": {
+  "bg": "#23302b",
+  "bg2": "#2f4039",
+  "ink": "#f5f1e6",
+  "accent": "#f2c14e",
+  "on_accent": "#23302b"
+ },
+ "fonts": {
+  "head": "Caveat Variable",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "radial-gradient(circle at 40% 30%, {bg2}, {bg})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 700,
+   "color": "{ink}",
+   "lineHeight": 1.0,
+   "scale": 1.5,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}eb",
+    "border": "0.04em solid {ink}b3",
+    "radius": 0.08,
+    "pad": [
+     0.6,
+     0.35
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "color": "{accent}",
+    "size": 0.24,
+    "gap": 0.4,
+    "lineHeight": 1.3,
+    "uppercase": true,
+    "letterSpacing": 0.2
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.5
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 1.1,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.08,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.9,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

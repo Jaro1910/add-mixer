@@ -1,0 +1,13 @@
+{
+ "id": "music_only",
+ "kind": "sound",
+ "name": {
+  "en": "Music only",
+  "pl": "Sam podkład"
+ },
+ "voice": false,
+ "music": true,
+ "roles": [
+  "music"
+ ]
+}

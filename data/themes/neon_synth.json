@@ -1,0 +1,101 @@
+{
+ "id": "neon_synth",
+ "name": {
+  "en": "Synth",
+  "pl": "Synth"
+ },
+ "category": "neon",
+ "photos": "announcement",
+ "colors": {
+  "bg": "#2b0a5c",
+  "bg2": "#ff4f8b",
+  "ink": "#ffffff",
+  "accent": "#00e5ff",
+  "on_accent": "#2b0a5c"
+ },
+ "fonts": {
+  "head": "Outfit Variable",
+  "sub": "Space Grotesk Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg}, {bg2} 72%, #ffb86b)",
+  "scrim": "linear-gradient(180deg, {bg}b3, {bg2}66)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 900,
+   "italic": true,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.05,
+   "scale": 1.05,
+   "shadow": "0.05em 0.05em 0 #ff2bd6, 0.1em 0.1em 0 {accent}",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "color": "{ink}",
+    "size": 0.44,
+    "gap": 0.6,
+    "lineHeight": 1.3,
+    "italic": false,
+    "letterSpacing": 0.08
+   },
+   "mark": {
+    "color": "#ffe14a"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.0
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{bg}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{ink}",
+     "radius": 0.1,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0,
+     "shadow": "0.12em 0.12em 0 #ff2bd6"
+    },
+    "sub": {
+     "color": "{bg}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{bg}",
+     "fill": null,
+     "underline": null
+    },
+    "italic": true
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.3
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

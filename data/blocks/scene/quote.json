@@ -1,0 +1,16 @@
+{
+ "id": "quote",
+ "kind": "scene",
+ "name": {
+  "en": "Quote",
+  "pl": "Cytat"
+ },
+ "recipe": "A customer's opinion, only if the sources contain one; otherwise one sentence of what the product is for.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

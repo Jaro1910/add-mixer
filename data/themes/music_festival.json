@@ -1,0 +1,97 @@
+{
+ "id": "music_festival",
+ "name": {
+  "en": "Festival",
+  "pl": "Festiwal"
+ },
+ "category": "music",
+ "photos": "event",
+ "colors": {
+  "bg": "#ff6b35",
+  "bg2": "#ffd166",
+  "ink": "#ffffff",
+  "accent": "#004e89",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Unbounded Variable",
+  "sub": "Outfit Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg2}, {bg} 55%, {accent})",
+  "scrim": "linear-gradient(180deg, {bg2}66, {bg}99 50%, {accent}e6)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 800,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.1,
+   "scale": 0.85,
+   "shadow": "0.06em 0.06em 0 {accent}",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "color": "{ink}",
+    "size": 0.56,
+    "gap": 0.5,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "color": "{bg2}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.7
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{bg2}",
+     "radius": 1.3,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0,
+     "shadow": "0.1em 0.1em 0 {accent}"
+    },
+    "sub": {
+     "color": "{accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.05
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

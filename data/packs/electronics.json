@@ -1,0 +1,34 @@
+{
+ "id": "electronics",
+ "vocabulary": [
+  "screen",
+  "battery life",
+  "performance",
+  "connect",
+  "storage",
+  "compact",
+  "update"
+ ],
+ "arguments": [
+  "what the user can do with it",
+  "key parameters from the product card",
+  "what is in the box, compatibility",
+  "price and availability"
+ ],
+ "tone": "clear, modern, specific",
+ "visual_style": "clean product shots, dark or neutral background, screen content visible, crisp reflections",
+ "calls_to_action": [
+  "Check the specs",
+  "Buy now",
+  "Compare models"
+ ],
+ "forbidden_promises": [
+  "parameters, battery times or compatibility not in the product card",
+  "'fastest' or 'best' without a source",
+  "comparisons with named competitors"
+ ],
+ "examples": [
+  "Thirty hours on one charge. Ten minutes of charging gives you the whole commute.",
+  "Pairs in two taps and stays connected. Sound you notice, a case you forget in your pocket."
+ ]
+}

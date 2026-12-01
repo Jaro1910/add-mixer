@@ -1,0 +1,107 @@
+[
+ {
+  "id": "product_banner",
+  "name": {
+   "en": "Product banner",
+   "pl": "Baner produktowy"
+  }
+ },
+ {
+  "id": "promotion",
+  "name": {
+   "en": "Promotion, sale, discount code",
+   "pl": "Promocja, wyprzedaż, kod rabatowy"
+  }
+ },
+ {
+  "id": "new_product",
+  "name": {
+   "en": "New product, teaser, countdown",
+   "pl": "Nowość, zapowiedź, odliczanie"
+  }
+ },
+ {
+  "id": "slideshow",
+  "name": {
+   "en": "Slideshow of photos",
+   "pl": "Pokaz slajdów ze zdjęć"
+  }
+ },
+ {
+  "id": "voiceover_video",
+  "name": {
+   "en": "Video with voice-over",
+   "pl": "Wideo z lektorem"
+  }
+ },
+ {
+  "id": "own_recording",
+  "name": {
+   "en": "Own recording with subtitles",
+   "pl": "Własne nagranie z napisami"
+  }
+ },
+ {
+  "id": "before_after",
+  "name": {
+   "en": "Before and after, comparison",
+   "pl": "Przed i po, porównanie"
+  }
+ },
+ {
+  "id": "opinions",
+  "name": {
+   "en": "Customer opinions and quotes",
+   "pl": "Opinie klientów i cytaty"
+  }
+ },
+ {
+  "id": "guide",
+  "name": {
+   "en": "Guide, how it works in steps",
+   "pl": "Poradnik, „jak to działa” w krokach"
+  }
+ },
+ {
+  "id": "list",
+  "name": {
+   "en": "List, top 5, multi-slide carousel",
+   "pl": "Lista, „top 5”, karuzela wieloslajdowa"
+  }
+ },
+ {
+  "id": "event",
+  "name": {
+   "en": "Event, invitation",
+   "pl": "Wydarzenie, zaproszenie"
+  }
+ },
+ {
+  "id": "local_business",
+  "name": {
+   "en": "Local business: services, hours, contact",
+   "pl": "Firma lokalna: usługi, godziny, kontakt"
+  }
+ },
+ {
+  "id": "brand_story",
+  "name": {
+   "en": "Brand and story",
+   "pl": "Marka i historia"
+  }
+ },
+ {
+  "id": "app_screen",
+  "name": {
+   "en": "App, game, website: screen recording in a device frame",
+   "pl": "Aplikacja, gra, strona: nagranie ekranu w ramce urządzenia"
+  }
+ },
+ {
+  "id": "announcement",
+  "name": {
+   "en": "Announcement, recruitment",
+   "pl": "Ogłoszenie, rekrutacja"
+  }
+ }
+]

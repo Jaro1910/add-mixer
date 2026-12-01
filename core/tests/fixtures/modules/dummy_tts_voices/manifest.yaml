@@ -1,0 +1,32 @@
+# Test module (atrapa). Loads no model; see ../_dummy_common/server.py.
+id: dummy_tts_voices
+name: "Dummy text-to-speech with described voices"
+version: 0.1.0
+roles: [tts]
+environment:
+  python: "3.12"        # stage 1: runs on the core's interpreter, standard library only
+  packages: []
+weights: []
+requirements:
+  vram_mb: 4000       # simulated, so the GPU manager has something to schedule
+  disk_mb: 0
+questions: []
+start:
+  command: ["{python}", "{module_dir}/../_dummy_common/server.py", "--id", "dummy_tts_voices", "--roles", "tts", "--port", "{port}"]
+test:
+  role: tts
+  params: {"text": "This is a test"}
+capabilities: {voice_design: true, style: true, languages: [en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, hu, ko, ja, hi]}  # a long list of languages, so the brief can be tested
+prompt_profile:
+  # How to write for this model (SPEC 9, layer 3). A speech model reads digits and abbreviations unpredictably, so it gets
+  # a separate text in which everything is written the way it is spoken. The text shown on screen keeps the digits.
+  spoken_text: true
+  voice_design: true
+  voice_rules:
+    - "In `voice` describe the one voice of the ad, in English."
+    - "For every scene write `voice_style`: the tone of that scene."
+  spoken_rules:
+    - "Write every number in words, in the language of the ad, the way it is read aloud. A price like \"14.99\" becomes \"czternaście dziewięćdziesiąt dziewięć\" (in Polish)."
+    - "Write units and symbols as words, in the right grammatical form: \"30g\" becomes \"trzydzieści gram\" (in Polish); the same for kg, ml, %, currency signs and the like."
+    - "Spell abbreviations and acronyms the way their letters are pronounced in that language: \"CPK\" becomes \"ce pe ka\" (in Polish). An acronym that is read as a word stays a word."
+    - "No digits and no symbols may remain in this text. Everything else is word for word the same as the voice-over."

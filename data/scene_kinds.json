@@ -1,0 +1,101 @@
+[
+ {
+  "id": "photo_zoom",
+  "name": {
+   "en": "Photo + zoom",
+   "pl": "Zdjęcie + zoom"
+  },
+  "source": "photo",
+  "motion": "zoom",
+  "needs_video_model": false,
+  "script_hint": "A still photo shown with a slow zoom: one clear subject, a calm moment."
+ },
+ {
+  "id": "video",
+  "name": {
+   "en": "Video",
+   "pl": "Wideo"
+  },
+  "source": "photo",
+  "motion": "model_i2v",
+  "needs_video_model": true,
+  "script_hint": "A moving shot made by a video model from a first frame: one simple action that can happen in a few seconds."
+ },
+ {
+  "id": "photo_camera_effect",
+  "name": {
+   "en": "Photo + camera move + effect",
+   "pl": "Zdjęcie + ruch kamery + efekt"
+  },
+  "source": "photo",
+  "motion": "camera",
+  "needs_video_model": false,
+  "script_hint": "A still photo with a camera move and an overlaid effect: a scene with atmosphere and depth."
+ },
+ {
+  "id": "product_photo",
+  "name": {
+   "en": "Product photo (CTA)",
+   "pl": "Zdjęcie produktu (CTA)"
+  },
+  "source": "photo",
+  "motion": "none",
+  "needs_video_model": false,
+  "script_hint": "The product alone, clearly visible, from the user's product photos."
+ },
+ {
+  "id": "photo_static",
+  "name": {
+   "en": "Static photo",
+   "pl": "Zdjęcie statyczne"
+  },
+  "source": "photo",
+  "motion": "none",
+  "needs_video_model": false,
+  "script_hint": "A still photo without movement."
+ },
+ {
+  "id": "photo_camera",
+  "name": {
+   "en": "Photo + camera move",
+   "pl": "Zdjęcie + ruch kamery"
+  },
+  "source": "photo",
+  "motion": "camera",
+  "needs_video_model": false,
+  "script_hint": "A still photo with a camera move across it: a wider scene with something to travel over."
+ },
+ {
+  "id": "talking_person",
+  "name": {
+   "en": "Person speaking to the camera",
+   "pl": "Postać mówiąca do kamery"
+  },
+  "source": "photo",
+  "motion": "model_s2v",
+  "needs_video_model": true,
+  "script_hint": "A person looking at the camera and speaking; the voice-over is what this person says."
+ },
+ {
+  "id": "own_footage",
+  "name": {
+   "en": "Fragment of own recording",
+   "pl": "Fragment własnego nagrania"
+  },
+  "source": "footage",
+  "motion": "none",
+  "needs_video_model": false,
+  "script_hint": "A fragment of the user's own recording: write the text to fit what the recordings show."
+ },
+ {
+  "id": "plain_card",
+  "name": {
+   "en": "Text card",
+   "pl": "Plansza"
+  },
+  "source": "none",
+  "motion": "none",
+  "needs_video_model": false,
+  "script_hint": "No picture: text on a background. Leave the image description empty."
+ }
+]

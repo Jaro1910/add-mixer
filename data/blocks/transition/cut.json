@@ -1,0 +1,9 @@
+{
+ "id": "cut",
+ "kind": "transition",
+ "name": {
+  "en": "Cut",
+  "pl": "Cięcie"
+ },
+ "duration": 0.0
+}

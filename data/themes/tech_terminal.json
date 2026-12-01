@@ -1,0 +1,111 @@
+{
+ "id": "tech_terminal",
+ "name": {
+  "en": "Terminal",
+  "pl": "Terminal"
+ },
+ "category": "tech",
+ "photos": "new_product",
+ "colors": {
+  "bg": "#0b0f14",
+  "bg2": "#132030",
+  "ink": "#d7e3f0",
+  "accent": "#37f29a",
+  "on_accent": "#0b0f14"
+ },
+ "fonts": {
+  "head": "JetBrains Mono Variable",
+  "sub": "JetBrains Mono Variable"
+ },
+ "base": {
+  "background": "linear-gradient({accent}1a 1px, transparent 1px) 0 0 / 60px 60px, linear-gradient(90deg, {accent}1a 1px, transparent 1px) 0 0 / 60px 60px, radial-gradient(circle at 50% 40%, {bg2}, {bg} 75%)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 700,
+   "color": "{ink}",
+   "lineHeight": 1.15,
+   "letterSpacing": -0.03,
+   "shadow": "none",
+   "scale": 0.82,
+   "plate": {
+    "fill": "{bg}d9",
+    "blur": 0.3,
+    "border": "2px solid {accent}80",
+    "radius": 0.16,
+    "pad": [
+     0.7,
+     0.6
+    ],
+    "full": true
+   },
+   "rule": {
+    "side": "top",
+    "color": "{accent}",
+    "size": 0.09,
+    "length": 0.9
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 400,
+    "color": "{accent}",
+    "size": 0.5,
+    "gap": 0.5,
+    "lineHeight": 1.35
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "{on_accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.6,
+    "fontWeight": 800
+   }
+  },
+  "cta": {
+   "text": {
+    "color": "{on_accent}",
+    "rule": null,
+    "plate": {
+     "fill": "{accent}",
+     "border": null,
+     "blur": 0,
+     "full": false,
+     "pad": [
+      1.0,
+      0.55
+     ],
+     "shadow": "0 0 0.9em {accent}80"
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "fill": "{on_accent}",
+     "color": "{accent}"
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "plate": {
+     "fill": "{bg}99"
+    }
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "elegant_noir",
+ "name": {
+  "en": "Noir",
+  "pl": "Noir"
+ },
+ "category": "elegant",
+ "photos": "own_recording",
+ "colors": {
+  "bg": "#0c0b0a",
+  "bg2": "#2e271d",
+  "ink": "#f5efe6",
+  "accent": "#c9a66b",
+  "on_accent": "#0c0b0a"
+ },
+ "fonts": {
+  "head": "Playfair Display Variable",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "radial-gradient(circle at 50% 35%, {bg2}, {bg} 75%)",
+  "frame": {
+   "color": "{accent}",
+   "width": 0.002,
+   "margin": 0.035
+  },
+  "text": {
+   "shade": "{bg}e0",
+   "fontFamily": "{head}",
+   "fontWeight": 500,
+   "color": "{ink}",
+   "lineHeight": 1.12,
+   "shadow": "0 0.02em 0.3em #00000080",
+   "rule": {
+    "side": "top",
+    "color": "{accent}",
+    "size": 0.025,
+    "length": 1.4
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{ink}cc",
+    "size": 0.34,
+    "gap": 0.8,
+    "uppercase": true,
+    "letterSpacing": 0.3,
+    "lineHeight": 1.5
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.9
+   }
+  },
+  "quote": {
+   "text": {
+    "italic": true
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "fontFamily": "{sub}",
+    "fontWeight": 600,
+    "scale": 0.5,
+    "uppercase": true,
+    "letterSpacing": 0.24,
+    "color": "{accent}",
+    "rule": null,
+    "shadow": "none",
+    "plate": {
+     "fill": "{bg}b3",
+     "border": "0.05em solid {accent}",
+     "pad": [
+      1.6,
+      0.9
+     ]
+    },
+    "sub": {
+     "size": 0.7,
+     "gap": 0.5,
+     "letterSpacing": 0.1,
+     "uppercase": false
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.15,
+    "shadow": "none"
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

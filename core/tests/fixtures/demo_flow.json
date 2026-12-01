@@ -1,0 +1,49 @@
+{
+  "id": "demo",
+  "name": {"en": "Demo flow (test modules)", "pl": "Przepływ przykładowy (moduły testowe)"},
+  "cards": [
+    {"id": "sources", "kind": "input", "title": {"en": "Sources", "pl": "Źródła"},
+     "fields": [
+       {"id": "text", "type": "textarea", "label": {"en": "Product description", "pl": "Opis produktu"}},
+       {"id": "url", "type": "text", "label": {"en": "Product page address", "pl": "Adres strony produktu"}}
+     ]},
+    {"id": "product", "role": "llm", "title": {"en": "Product card", "pl": "Karta produktu"}, "requires": ["sources"],
+     "params": {
+       "instruction": "Fill in the product card using only the user's sources.",
+       "data": "{sources}",
+       "schema": {"type": "object", "required": ["name", "description", "features", "price", "audience", "category"],
+         "properties": {"name": {"type": "string"}, "description": {"type": "string"},
+           "features": {"type": "array", "minItems": 3, "items": {"type": "string"}},
+           "price": {"type": "string"}, "audience": {"type": "string"}, "category": {"type": "string"}}}}},
+    {"id": "script", "role": "llm", "title": {"en": "Script", "pl": "Scenariusz"}, "requires": ["product"],
+     "params": {
+       "instruction": "Write a three-scene script using only facts from the product card.",
+       "data": "{product}",
+       "schema": {"type": "object", "required": ["scenes"], "properties": {"scenes": {"type": "array", "minItems": 3,
+         "items": {"type": "object", "required": ["id", "voiceover", "on_screen_text", "image_description"],
+           "properties": {"id": {"type": "string"}, "voiceover": {"type": "string"},
+             "on_screen_text": {"type": "string"}, "image_description": {"type": "string"}}}}}}}},
+    {"id": "voice", "role": "tts", "title": {"en": "Voice-over", "pl": "Lektor"}, "requires": ["script"],
+     "foreach": {"card": "script", "path": "scenes"},
+     "params": {"text": "{item.voiceover}", "language": "en", "tempo": 1.0}},
+    {"id": "subtitles", "role": "transcription", "function": "align", "title": {"en": "Subtitles", "pl": "Napisy"},
+     "requires": ["script", "voice"], "foreach": {"card": "script", "path": "scenes"},
+     "params": {"text": "{item.voiceover}"}, "files": {"audio": "voice"}},
+    {"id": "images", "role": "image", "title": {"en": "Scene images", "pl": "Obrazy scen"}, "requires": ["script"],
+     "foreach": {"card": "script", "path": "scenes"},
+     "params": {"prompt": "{item.image_description}", "negative": "", "width": 544, "height": 960}},
+    {"id": "image_check", "role": "vision", "title": {"en": "Image description", "pl": "Opis obrazów"},
+     "requires": ["images"], "foreach": {"card": "images"},
+     "params": {"question": "Describe what is visible in the image."}, "files": {"image": "images"}},
+    {"id": "cutout", "role": "background_removal", "title": {"en": "Background removal", "pl": "Usuwanie tła"},
+     "requires": ["images"], "foreach": {"card": "images"}, "files": {"image": "images"}},
+    {"id": "video", "role": "video", "title": {"en": "Scene videos", "pl": "Wideo scen"},
+     "requires": ["images", "voice"], "foreach": {"card": "images"},
+     "params": {"prompt": "slow camera move", "duration": "{voice.duration}", "fps": 24, "width": 544, "height": 960},
+     "files": {"start_image": "images"}},
+    {"id": "music", "role": "music", "title": {"en": "Music", "pl": "Muzyka"}, "requires": ["voice"],
+     "params": {"description": "calm background music", "duration": 8}},
+    {"id": "final", "role": "upscale", "title": {"en": "Final (upscale)", "pl": "Finał (upscale)"},
+     "requires": ["video"], "foreach": {"card": "video"}, "params": {"scale": 2}, "files": {"input": "video"}}
+  ]
+}

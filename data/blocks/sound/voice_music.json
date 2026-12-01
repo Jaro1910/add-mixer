@@ -1,0 +1,14 @@
+{
+ "id": "voice_music",
+ "kind": "sound",
+ "name": {
+  "en": "Voice-over and music",
+  "pl": "Lektor i muzyka"
+ },
+ "voice": true,
+ "music": true,
+ "roles": [
+  "tts",
+  "music"
+ ]
+}

@@ -1,0 +1,28 @@
+# WAN 2.2 (role: video), run the way the owner already runs it: the WAN worker and the ComfyUI graph of an
+# existing working folder. Nothing is installed here; the module only hands tasks to that set-up.
+#   image-to-video: umT5 prompt encoding in the folder's main environment, generation in its venv-wan
+#   speech-to-video (a person speaking): the folder's ComfyUI graph; the module starts ComfyUI itself when it is not running
+id: wan22_local
+name: "WAN 2.2 (own working set-up)"
+version: 1.0.0
+roles: [video]
+environment:
+  python: "3.12"      # the adapter uses only the standard library, so it runs on the core's interpreter
+  packages: []
+weights: []
+license:
+  name: Apache-2.0
+  url: https://github.com/Wan-Video/Wan2.2
+  commercial_use: true
+requirements:
+  gpus: [23000, 16000]   # both experts share the first card, the VAE and the prompt encoder use the second
+  disk_mb: 0
+questions:
+  - id: dir
+    type: path
+    label: {en: "Folder of the working WAN set-up (with venv, venv-wan and src)", pl: "Folder działającego zestawu WAN (z venv, venv-wan i src)"}
+start:
+  command: ["{python}", "{module_dir}/server.py", "--port", "{port}", "--dir", "{answers[dir]}"]
+  startup_timeout_s: 30
+capabilities: {i2v: true, s2v: true, max_seconds: 5}
+prompt_profile: {style: description, language: en}

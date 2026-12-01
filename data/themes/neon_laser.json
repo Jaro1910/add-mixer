@@ -1,0 +1,98 @@
+{
+ "id": "neon_laser",
+ "name": {
+  "en": "Laser",
+  "pl": "Laser"
+ },
+ "category": "neon",
+ "photos": "promotion",
+ "colors": {
+  "bg": "#0a0a0a",
+  "bg2": "#1c1c1c",
+  "ink": "#b6ff00",
+  "accent": "#b6ff00",
+  "on_accent": "#0a0a0a"
+ },
+ "fonts": {
+  "head": "Anton",
+  "sub": "Space Grotesk Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg2}, {bg})",
+  "scrim": "linear-gradient(to top, {bg}f2 0%, {bg}8c 45%, {bg}40 100%)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.12,
+   "letterSpacing": 0.01,
+   "scale": 1.3,
+   "shadow": "none",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "#ffffff",
+    "size": 0.36,
+    "gap": 0.5,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "{on_accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.6
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 1.0,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.6
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

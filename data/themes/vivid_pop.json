@@ -1,0 +1,127 @@
+{
+ "id": "vivid_pop",
+ "name": {
+  "en": "Pop",
+  "pl": "Pop"
+ },
+ "category": "vivid",
+ "photos": "promotion",
+ "colors": {
+  "bg": "#ffe600",
+  "bg2": "#ffb300",
+  "ink": "#111111",
+  "accent": "#ff3d2e",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Anton",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "{bg}",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.24,
+   "letterSpacing": 0.01,
+   "shadow": "none",
+   "scale": 1.15,
+   "plate": {
+    "fill": "{bg}",
+    "pad": [
+     0.4,
+     0.28
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 800,
+    "color": "{ink}",
+    "size": 0.44,
+    "gap": 0.4,
+    "uppercase": true,
+    "letterSpacing": 0.04,
+    "lineHeight": 1.25
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "{on_accent}"
+   }
+  }
+ },
+ "scenes": {
+  "hook": {
+   "text": {
+    "color": "{on_accent}",
+    "plate": {
+     "fill": "{accent}",
+     "bleed": true
+    },
+    "sub": {
+     "color": "{on_accent}"
+    },
+    "mark": {
+     "fill": "{bg}",
+     "color": "{ink}"
+    }
+   }
+  },
+  "price": {
+   "text": {
+    "scale": 2.4,
+    "color": "{on_accent}",
+    "plate": {
+     "fill": "{accent}",
+     "pad": [
+      0.3,
+      0.2
+     ]
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "size": 0.24
+    },
+    "mark": {
+     "fill": null,
+     "color": "{on_accent}"
+    }
+   }
+  },
+  "cta": {
+   "text": {
+    "color": "{bg}",
+    "plate": {
+     "fill": "{ink}",
+     "pad": [
+      0.7,
+      0.35
+     ]
+    },
+    "sub": {
+     "color": "{bg}",
+     "uppercase": false,
+     "fontWeight": 600
+    }
+   }
+  },
+  "plain": {
+   "background": "linear-gradient(180deg, {bg}, {bg2})",
+   "text": {
+    "scale": 1.5,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

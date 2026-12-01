@@ -1,0 +1,128 @@
+[
+ {
+  "id": "food",
+  "name": {
+   "en": "Food and drink",
+   "pl": "Jedzenie i napoje"
+  }
+ },
+ {
+  "id": "fashion",
+  "name": {
+   "en": "Fashion and accessories",
+   "pl": "Moda i dodatki"
+  }
+ },
+ {
+  "id": "beauty",
+  "name": {
+   "en": "Beauty and cosmetics",
+   "pl": "Uroda i kosmetyki"
+  }
+ },
+ {
+  "id": "health",
+  "name": {
+   "en": "Health and supplements",
+   "pl": "Zdrowie i suplementy"
+  }
+ },
+ {
+  "id": "home",
+  "name": {
+   "en": "Home and garden",
+   "pl": "Dom i ogród"
+  }
+ },
+ {
+  "id": "tools",
+  "name": {
+   "en": "Tools and construction",
+   "pl": "Narzędzia i budownictwo"
+  }
+ },
+ {
+  "id": "electronics",
+  "name": {
+   "en": "Electronics",
+   "pl": "Elektronika"
+  }
+ },
+ {
+  "id": "automotive",
+  "name": {
+   "en": "Automotive",
+   "pl": "Motoryzacja"
+  }
+ },
+ {
+  "id": "sport",
+  "name": {
+   "en": "Sport and outdoor",
+   "pl": "Sport i outdoor"
+  }
+ },
+ {
+  "id": "kids",
+  "name": {
+   "en": "Children and toys",
+   "pl": "Dzieci i zabawki"
+  }
+ },
+ {
+  "id": "pets",
+  "name": {
+   "en": "Pets",
+   "pl": "Zwierzęta"
+  }
+ },
+ {
+  "id": "local_services",
+  "name": {
+   "en": "Local services",
+   "pl": "Usługi lokalne"
+  }
+ },
+ {
+  "id": "education",
+  "name": {
+   "en": "Education and courses",
+   "pl": "Edukacja i kursy"
+  }
+ },
+ {
+  "id": "software",
+  "name": {
+   "en": "Software, apps and games",
+   "pl": "Oprogramowanie, aplikacje i gry"
+  }
+ },
+ {
+  "id": "travel",
+  "name": {
+   "en": "Travel and events",
+   "pl": "Turystyka i wydarzenia"
+  }
+ },
+ {
+  "id": "finance",
+  "name": {
+   "en": "Finance and insurance",
+   "pl": "Finanse i ubezpieczenia"
+  }
+ },
+ {
+  "id": "culture",
+  "name": {
+   "en": "Culture and books",
+   "pl": "Kultura i książki"
+  }
+ },
+ {
+  "id": "general",
+  "name": {
+   "en": "General",
+   "pl": "Ogólna"
+  }
+ }
+]

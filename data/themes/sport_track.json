@@ -1,0 +1,87 @@
+{
+ "id": "sport_track",
+ "name": {
+  "en": "Track",
+  "pl": "Bieżnia"
+ },
+ "category": "sport",
+ "photos": "announcement",
+ "colors": {
+  "bg": "#ff4d00",
+  "bg2": "#c93a00",
+  "ink": "#ffffff",
+  "accent": "#111111",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Anton",
+  "sub": "Inter Variable"
+ },
+ "base": {
+  "background": "repeating-linear-gradient(90deg, {bg} 0 150px, {bg2} 150px 156px)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.2,
+   "scale": 1.25,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}",
+    "bleed": true,
+    "pad": [
+     0,
+     0.4
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 800,
+    "color": "{ink}",
+    "size": 0.34,
+    "gap": 0.3,
+    "lineHeight": 1.3,
+    "uppercase": true
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "{on_accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.5
+   }
+  },
+  "cta": {
+   "text": {
+    "plate": {
+     "fill": "{accent}"
+    },
+    "mark": {
+     "fill": "{bg}",
+     "color": "{ink}"
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.6,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

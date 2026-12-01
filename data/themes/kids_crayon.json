@@ -1,0 +1,109 @@
+{
+ "id": "kids_crayon",
+ "name": {
+  "en": "Crayons",
+  "pl": "Kredki"
+ },
+ "category": "kids",
+ "photos": "product_banner",
+ "colors": {
+  "bg": "#fff8e7",
+  "bg2": "#ffe9b8",
+  "ink": "#2b2d42",
+  "accent": "#ff595e",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Caveat Variable",
+  "sub": "Fredoka Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 700,
+   "color": "{ink}",
+   "lineHeight": 1.0,
+   "scale": 1.45,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}",
+    "border": "0.07em dashed {accent}",
+    "radius": 0.35,
+    "pad": [
+     0.6,
+     0.35
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "#1982c4",
+    "size": 0.34,
+    "gap": 0.35,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.4,
+    "plate": {
+     "border": "0.07em dashed #8ac926"
+    }
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.8,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 1.2,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    },
+    "fontFamily": "{sub}",
+    "fontWeight": 600
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.8,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

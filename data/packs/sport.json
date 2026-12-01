@@ -1,0 +1,34 @@
+{
+ "id": "sport",
+ "vocabulary": [
+  "training",
+  "lightweight",
+  "breathable",
+  "grip",
+  "endurance",
+  "trail",
+  "gear"
+ ],
+ "arguments": [
+  "what activity it is for",
+  "materials and weight from the product card",
+  "comfort and durability in use",
+  "for beginners or advanced"
+ ],
+ "tone": "energetic, motivating, short",
+ "visual_style": "movement, outdoor or gym, natural light, product in use",
+ "calls_to_action": [
+  "Get ready",
+  "Order now",
+  "Choose your size"
+ ],
+ "forbidden_promises": [
+  "performance or health results promised to the user",
+  "parameters not in the product card",
+  "endorsements by athletes that are not in the sources"
+ ],
+ "examples": [
+  "Seven kilos lighter than your old one. You will feel it on the first hill.",
+  "Dries in an hour, packs into its own pocket. Ready for the next morning."
+ ]
+}

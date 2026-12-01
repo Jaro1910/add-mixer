@@ -1,0 +1,104 @@
+{
+ "id": "craft_thread",
+ "name": {
+  "en": "Thread",
+  "pl": "Nić"
+ },
+ "category": "craft",
+ "photos": "own_recording",
+ "colors": {
+  "bg": "#2f3e46",
+  "bg2": "#354f52",
+  "ink": "#f1ede4",
+  "accent": "#e9c46a",
+  "on_accent": "#2f3e46"
+ },
+ "fonts": {
+  "head": "Montserrat Variable",
+  "sub": "Caveat Variable"
+ },
+ "base": {
+  "background": "linear-gradient(170deg, {bg2}, {bg})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 600,
+   "color": "{ink}",
+   "lineHeight": 1.12,
+   "scale": 0.95,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}e0",
+    "border": "0.06em dashed {accent}",
+    "radius": 0.5,
+    "pad": [
+     0.85,
+     0.55
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{accent}",
+    "size": 0.78,
+    "gap": 0.1,
+    "lineHeight": 1.1
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.9
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.5,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0,
+     "border": "0.06em dashed {on_accent}"
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.25
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

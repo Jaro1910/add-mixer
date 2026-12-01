@@ -1,0 +1,27 @@
+# SeedVR2 (role: upscale, picture and video), run the way the owner already runs it: the SeedVR2 function
+# of an existing working folder, through ComfyUI. Nothing is installed here. The module starts ComfyUI itself
+# when it is not running and stops it when it frees its memory.
+id: seedvr2_local
+name: "SeedVR2 (own working set-up)"
+version: 1.0.0
+roles: [upscale]
+environment:
+  python: "3.12"      # the adapter uses only the standard library, so it runs on the core's interpreter
+  packages: []
+weights: []
+license:
+  name: Apache-2.0
+  url: https://github.com/ByteDance-Seed/SeedVR
+  commercial_use: true
+requirements:
+  vram_mb: 18000      # ComfyUI with the SeedVR2 model, on the card the program gives this module
+  disk_mb: 0
+questions:
+  - id: dir
+    type: path
+    label: {en: "Folder of the working SeedVR2 set-up (with venv and src)", pl: "Folder działającego zestawu SeedVR2 (z venv i src)"}
+start:
+  command: ["{python}", "{module_dir}/server.py", "--port", "{port}", "--dir", "{answers[dir]}"]
+  startup_timeout_s: 30
+capabilities: {image: true, video: true}
+prompt_profile: {}

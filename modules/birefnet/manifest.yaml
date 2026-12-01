@@ -1,0 +1,39 @@
+# BiRefNet (role: background removal). Weights and model code from the authors' repository
+# (ZhengPeng7/BiRefNet, MIT), pinned to a revision; the checksums also cover the model's own Python files.
+id: birefnet
+name: "BiRefNet"
+version: 1.0.0
+roles: [background_removal]
+environment:
+  python: "3.11"
+  torch:
+    packages: ["torch==2.11.0", "torchvision==0.26.0"]
+    index_url: https://download.pytorch.org/whl/cu128
+  packages:
+    - "transformers==5.17.0"
+    - "timm==1.0.15"
+    - "kornia==0.8.0"
+    - "einops==0.8.1"
+    - "pillow==12.3.0"
+weights:
+  - {url: "https://huggingface.co/ZhengPeng7/BiRefNet/resolve/e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4/model.safetensors", path: "model.safetensors", size_bytes: 444473596, sha256: "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"}
+  - {url: "https://huggingface.co/ZhengPeng7/BiRefNet/resolve/e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4/birefnet.py", path: "birefnet.py", size_bytes: 91896, sha256: "208771ae626f653d64128fbf2d6ac9f8e645c5cc5e286258a73ec3322bbfe5ef"}
+  - {url: "https://huggingface.co/ZhengPeng7/BiRefNet/resolve/e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4/BiRefNet_config.py", path: "BiRefNet_config.py", size_bytes: 298, sha256: "e7b8c2a74f6cea6a59553d517f71d47f2c1d90e670a13416af17c25fe2f3dc52"}
+  - {url: "https://huggingface.co/ZhengPeng7/BiRefNet/resolve/e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4/config.json", path: "config.json", size_bytes: 405, sha256: "c97ea21569daf66b205491a4635147dd3bc42c7c168b89d7d75b53f67ef548ae"}
+license:
+  name: MIT
+  url: https://huggingface.co/ZhengPeng7/BiRefNet
+  commercial_use: true
+requirements:
+  vram_mb: 6000
+  disk_mb: 8000
+questions: []
+start:
+  command: ["{python}", "{module_dir}/server.py", "--port", "{port}", "--weights", "{weights_dir}"]
+  startup_timeout_s: 90
+test:
+  role: background_removal
+  params: {}
+  files: {image: test.png}
+capabilities: {mask: true}
+prompt_profile: {}

@@ -1,0 +1,105 @@
+{
+ "id": "food_fresh",
+ "name": {
+  "en": "Fresh",
+  "pl": "Świeże"
+ },
+ "category": "food",
+ "photos": "list",
+ "colors": {
+  "bg": "#ffffff",
+  "bg2": "#e8f6df",
+  "ink": "#1e3a1a",
+  "accent": "#6abf40",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Outfit Variable",
+  "sub": "Outfit Variable"
+ },
+ "base": {
+  "background": "linear-gradient(160deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 800,
+   "color": "{ink}",
+   "lineHeight": 1.06,
+   "letterSpacing": -0.02,
+   "shadow": "none",
+   "plate": {
+    "fill": "#ffffff",
+    "radius": 0.9,
+    "pad": [
+     0.9,
+     0.5
+    ],
+    "shadow": "0 0.3em 1em #1e3a1a33"
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{ink}b3",
+    "size": 0.46,
+    "gap": 0.45,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "fill": "{accent}",
+    "color": "#ffffff"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.0
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 1.3,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.25,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

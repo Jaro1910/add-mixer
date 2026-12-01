@@ -1,0 +1,88 @@
+{
+ "id": "neon_night",
+ "name": {
+  "en": "Night",
+  "pl": "Noc"
+ },
+ "category": "neon",
+ "photos": "event",
+ "colors": {
+  "bg": "#07030f",
+  "bg2": "#2a0a52",
+  "ink": "#ffffff",
+  "accent": "#ff2bd6",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Unbounded Variable",
+  "sub": "Space Grotesk Variable"
+ },
+ "base": {
+  "background": "radial-gradient(circle at 50% 30%, {bg2}, {bg} 72%)",
+  "scrim": "linear-gradient(to top, {bg}f2 0%, {bg}73 50%, {bg}b3 100%)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 800,
+   "color": "{ink}",
+   "uppercase": true,
+   "lineHeight": 1.12,
+   "scale": 0.78,
+   "shadow": "0 0 0.1em {accent}, 0 0 0.45em {accent}, 0 0 1.1em {accent}",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{ink}",
+    "size": 0.62,
+    "gap": 0.6,
+    "letterSpacing": 0.06,
+    "lineHeight": 1.3
+   },
+   "mark": {
+    "color": "#3df5ff"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.5
+   }
+  },
+  "cta": {
+   "text": {
+    "scale": 0.62,
+    "plate": {
+     "fill": "{bg}99",
+     "border": "0.07em solid {accent}",
+     "radius": 1.3,
+     "pad": [
+      1.2,
+      0.7
+     ],
+     "shadow": "0 0 0.7em {accent}, inset 0 0 0.7em {accent}80"
+    },
+    "sub": {
+     "gap": 0.3
+    }
+   }
+  },
+  "plain": {
+   "frame": {
+    "color": "{accent}",
+    "width": 0.004,
+    "margin": 0.035,
+    "radius": 0.04
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

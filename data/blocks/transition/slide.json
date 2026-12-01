@@ -1,0 +1,9 @@
+{
+ "id": "slide",
+ "kind": "transition",
+ "name": {
+  "en": "Slide",
+  "pl": "Przesunięcie"
+ },
+ "duration": 0.4
+}

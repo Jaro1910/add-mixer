@@ -1,0 +1,16 @@
+{
+ "id": "price",
+ "kind": "scene",
+ "name": {
+  "en": "Price",
+  "pl": "Cena"
+ },
+ "recipe": "The price exactly as in the product card. If the card has no price, name the main benefit instead.",
+ "slots": [
+  "product_card"
+ ],
+ "roles": [
+  "llm",
+  "image"
+ ]
+}

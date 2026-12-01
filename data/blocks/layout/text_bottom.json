@@ -1,0 +1,55 @@
+{
+ "id": "text_bottom",
+ "kind": "layout",
+ "name": {
+  "en": "Text at the bottom",
+  "pl": "Tekst na dole"
+ },
+ "text": {
+  "tall": {
+   "x": 0.06,
+   "y": 0.64,
+   "w": 0.88,
+   "h": 0.26,
+   "font": 0.075,
+   "align": "center",
+   "valign": "middle"
+  },
+  "square": {
+   "x": 0.06,
+   "y": 0.66,
+   "w": 0.88,
+   "h": 0.26,
+   "font": 0.075,
+   "align": "center",
+   "valign": "middle"
+  },
+  "wide": {
+   "x": 0.06,
+   "y": 0.62,
+   "w": 0.88,
+   "h": 0.3,
+   "font": 0.085,
+   "align": "center",
+   "valign": "middle"
+  },
+  "banner_wide": {
+   "x": 0.42,
+   "y": 0.1,
+   "w": 0.55,
+   "h": 0.8,
+   "font": 0.3,
+   "align": "center",
+   "valign": "middle"
+  },
+  "banner_tall": {
+   "x": 0.06,
+   "y": 0.62,
+   "w": 0.88,
+   "h": 0.3,
+   "font": 0.12,
+   "align": "center",
+   "valign": "middle"
+  }
+ }
+}

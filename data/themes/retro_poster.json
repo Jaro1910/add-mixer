@@ -1,0 +1,105 @@
+{
+ "id": "retro_poster",
+ "name": {
+  "en": "Poster",
+  "pl": "Plakat"
+ },
+ "category": "retro",
+ "photos": "brand_story",
+ "colors": {
+  "bg": "#f2e3c6",
+  "bg2": "#e6cf9f",
+  "ink": "#23324a",
+  "accent": "#d9482b",
+  "on_accent": "#f2e3c6"
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "sub": "DM Serif Display"
+ },
+ "base": {
+  "background": "repeating-linear-gradient(45deg, {bg}, {bg} 26px, {bg2} 26px, {bg2} 52px)",
+  "frame": {
+   "color": "{bg}",
+   "width": 0.014,
+   "margin": 0.03
+  },
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "lineHeight": 1.0,
+   "letterSpacing": 0.03,
+   "shadow": "none",
+   "scale": 1.45,
+   "plate": {
+    "fill": "{bg}",
+    "bleed": true,
+    "pad": [
+     0,
+     0.3
+    ]
+   },
+   "rule": {
+    "side": "bottom",
+    "color": "{accent}",
+    "size": 0.05,
+    "length": 2.2
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 400,
+    "italic": true,
+    "color": "{accent}",
+    "size": 0.5,
+    "gap": 0.25,
+    "lineHeight": 1.2
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.6
+   }
+  },
+  "cta": {
+   "text": {
+    "color": "{on_accent}",
+    "rule": null,
+    "plate": {
+     "fill": "{accent}"
+    },
+    "sub": {
+     "color": "{on_accent}"
+    },
+    "mark": {
+     "color": "{ink}"
+    }
+   }
+  },
+  "plain": {
+   "frame": {
+    "color": "{ink}",
+    "width": 0.006
+   },
+   "text": {
+    "plate": null,
+    "scale": 1.7
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

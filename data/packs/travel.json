@@ -1,0 +1,34 @@
+{
+ "id": "travel",
+ "vocabulary": [
+  "destination",
+  "date",
+  "stay",
+  "programme",
+  "tickets",
+  "experience",
+  "included"
+ ],
+ "arguments": [
+  "what the guest will experience",
+  "dates, place and what is included from the product card",
+  "for whom",
+  "how to book"
+ ],
+ "tone": "inviting, vivid, concrete about dates and place",
+ "visual_style": "wide shots of the place, people enjoying the moment, golden-hour light",
+ "calls_to_action": [
+  "Book now",
+  "Check the dates",
+  "Get tickets"
+ ],
+ "forbidden_promises": [
+  "dates, prices or included services not in the product card",
+  "weather or availability promises",
+  "'last places' unless in the product card"
+ ],
+ "examples": [
+  "Three days, two nights, breakfast with a view of the lake. Dates for May are open.",
+  "Doors open at six, first band at seven. Tickets at the gate cost more."
+ ]
+}

@@ -1,0 +1,35 @@
+# ACE-Step 1.5 (role: music). ACE-Step and its checkpoints are installed by ACE-Step's own setup ("uv sync",
+# checkpoints folder). This module starts its API server when music is needed and stops it afterwards.
+id: ace_step
+name: "ACE-Step 1.5"
+version: 1.0.0
+roles: [music]
+environment:
+  python: "3.12"      # the adapter uses only the standard library, so it runs on the core's interpreter
+  packages: []
+weights: []
+license:
+  name: MIT
+  url: https://github.com/ace-step/ACE-Step-1.5
+  commercial_use: true
+requirements:
+  vram_mb: 12000
+  disk_mb: 0
+questions:
+  - id: acestep_dir
+    type: path
+    default: "~/ACE-Step-1.5"
+    label: {en: "ACE-Step folder", pl: "Folder ACE-Step"}
+  - id: steps
+    type: text
+    default: "8"
+    label: {en: "Inference steps (turbo model: 8)", pl: "Liczba kroków (model turbo: 8)"}
+start:
+  command: ["{python}", "{module_dir}/server.py", "--port", "{port}", "--acestep-dir", "{answers[acestep_dir]}",
+            "--steps", "{answers[steps]}"]
+  startup_timeout_s: 30
+test:
+  role: music
+  params: {description: "Calm instrumental background music, piano and soft pads", duration: 10}
+capabilities: {min_duration: 10, max_duration: 600, instrumental: true}
+prompt_profile: {style: description, language: en}

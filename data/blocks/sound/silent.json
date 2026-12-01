@@ -1,0 +1,11 @@
+{
+ "id": "silent",
+ "kind": "sound",
+ "name": {
+  "en": "No sound",
+  "pl": "Bez dźwięku"
+ },
+ "voice": false,
+ "music": false,
+ "roles": []
+}

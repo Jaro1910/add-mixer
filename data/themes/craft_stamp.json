@@ -1,0 +1,107 @@
+{
+ "id": "craft_stamp",
+ "name": {
+  "en": "Stamp",
+  "pl": "Stempel"
+ },
+ "category": "craft",
+ "photos": "brand_story",
+ "colors": {
+  "bg": "#efe6d5",
+  "bg2": "#e0d2b8",
+  "ink": "#3b2f2f",
+  "accent": "#9c3d2e",
+  "on_accent": "#efe6d5"
+ },
+ "fonts": {
+  "head": "Oswald Variable",
+  "sub": "Fraunces Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 600,
+   "color": "{accent}",
+   "uppercase": true,
+   "letterSpacing": 0.08,
+   "lineHeight": 1.15,
+   "shadow": "none",
+   "plate": {
+    "fill": "{bg}e6",
+    "border": "0.16em double {accent}",
+    "radius": 0.12,
+    "pad": [
+     0.7,
+     0.4
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 500,
+    "color": "{ink}",
+    "size": 0.5,
+    "gap": 0.25,
+    "lineHeight": 1.3,
+    "italic": true,
+    "uppercase": false,
+    "letterSpacing": 0
+   },
+   "mark": {
+    "color": "{ink}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.0
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 0.12,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.3
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

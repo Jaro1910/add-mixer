@@ -1,0 +1,9 @@
+{
+ "id": "fade",
+ "kind": "transition",
+ "name": {
+  "en": "Fade",
+  "pl": "Przenikanie"
+ },
+ "duration": 0.4
+}

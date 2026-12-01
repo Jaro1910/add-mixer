@@ -1,0 +1,35 @@
+{
+ "id": "health",
+ "vocabulary": [
+  "daily",
+  "composition",
+  "dose",
+  "support",
+  "ingredient",
+  "capsule",
+  "routine"
+ ],
+ "arguments": [
+  "composition exactly as in the product card",
+  "how and when to take it",
+  "form and convenience",
+  "who it is meant for"
+ ],
+ "tone": "calm, factual, responsible",
+ "visual_style": "clean bright setting, packaging clearly visible, everyday situations, no medical staff unless in the sources",
+ "calls_to_action": [
+  "Check the composition",
+  "Order now",
+  "Learn more"
+ ],
+ "forbidden_promises": [
+  "claims that a product cures, treats or prevents a disease",
+  "effects, numbers or timeframes not in the product card",
+  "suggesting it replaces a varied diet or a doctor's advice",
+  "testimonials that are not in the sources"
+ ],
+ "examples": [
+  "One capsule with breakfast. What is in it: listed on the label, dose by dose.",
+  "Made for people who read the composition first. Here it is, in full."
+ ]
+}

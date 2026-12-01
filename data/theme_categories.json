@@ -1,0 +1,128 @@
+[
+ {
+  "id": "modern",
+  "name": {
+   "en": "Modern",
+   "pl": "Nowoczesne"
+  }
+ },
+ {
+  "id": "muted",
+  "name": {
+   "en": "Muted",
+   "pl": "Stonowane"
+  }
+ },
+ {
+  "id": "neon",
+  "name": {
+   "en": "Neon",
+   "pl": "Neony"
+  }
+ },
+ {
+  "id": "nature",
+  "name": {
+   "en": "Nature",
+   "pl": "Natura"
+  }
+ },
+ {
+  "id": "elegant",
+  "name": {
+   "en": "Elegant",
+   "pl": "Eleganckie"
+  }
+ },
+ {
+  "id": "vivid",
+  "name": {
+   "en": "Vivid",
+   "pl": "Wyraziste"
+  }
+ },
+ {
+  "id": "retro",
+  "name": {
+   "en": "Retro",
+   "pl": "Retro"
+  }
+ },
+ {
+  "id": "tech",
+  "name": {
+   "en": "Technical",
+   "pl": "Techniczne"
+  }
+ },
+ {
+  "id": "kids",
+  "name": {
+   "en": "Kids",
+   "pl": "Dla dzieci"
+  }
+ },
+ {
+  "id": "indie",
+  "name": {
+   "en": "Indie games",
+   "pl": "Gry i indie"
+  }
+ },
+ {
+  "id": "food",
+  "name": {
+   "en": "Food",
+   "pl": "Jedzenie"
+  }
+ },
+ {
+  "id": "beauty",
+  "name": {
+   "en": "Beauty",
+   "pl": "Uroda"
+  }
+ },
+ {
+  "id": "sport",
+  "name": {
+   "en": "Sport",
+   "pl": "Sport"
+  }
+ },
+ {
+  "id": "holiday",
+  "name": {
+   "en": "Holidays",
+   "pl": "Święta i okazje"
+  }
+ },
+ {
+  "id": "craft",
+  "name": {
+   "en": "Handmade",
+   "pl": "Rękodzieło"
+  }
+ },
+ {
+  "id": "business",
+  "name": {
+   "en": "Business",
+   "pl": "Biznes"
+  }
+ },
+ {
+  "id": "music",
+  "name": {
+   "en": "Music",
+   "pl": "Muzyka"
+  }
+ },
+ {
+  "id": "outdoor",
+  "name": {
+   "en": "Outdoor",
+   "pl": "Outdoor"
+  }
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "friendly",
+  "prompt": "friendly and direct",
+  "name": {
+   "en": "Friendly and direct",
+   "pl": "Przyjazny i bezpośredni"
+  }
+ },
+ {
+  "id": "professional",
+  "prompt": "professional and factual",
+  "name": {
+   "en": "Professional and factual",
+   "pl": "Profesjonalny i rzeczowy"
+  }
+ },
+ {
+  "id": "energetic",
+  "prompt": "energetic and motivating",
+  "name": {
+   "en": "Energetic and motivating",
+   "pl": "Energiczny i motywujący"
+  }
+ },
+ {
+  "id": "calm",
+  "prompt": "calm and reassuring",
+  "name": {
+   "en": "Calm and reassuring",
+   "pl": "Spokojny i kojący"
+  }
+ },
+ {
+  "id": "premium",
+  "prompt": "elegant and premium",
+  "name": {
+   "en": "Elegant and premium",
+   "pl": "Elegancki, premium"
+  }
+ },
+ {
+  "id": "playful",
+  "prompt": "playful and humorous",
+  "name": {
+   "en": "Playful and humorous",
+   "pl": "Zabawny, z humorem"
+  }
+ },
+ {
+  "id": "technical",
+  "prompt": "technical and precise",
+  "name": {
+   "en": "Technical and precise",
+   "pl": "Techniczny i precyzyjny"
+  }
+ },
+ {
+  "id": "warm",
+  "prompt": "warm and family-like",
+  "name": {
+   "en": "Warm and family-like",
+   "pl": "Ciepły i rodzinny"
+  }
+ },
+ {
+  "id": "bold",
+  "prompt": "bold and provocative",
+  "name": {
+   "en": "Bold and provocative",
+   "pl": "Odważny i wyrazisty"
+  }
+ }
+]

@@ -1,0 +1,85 @@
+{
+  "name": "add-mixer",
+  "version": "0.1.0",
+  "description": "Local program for making image and video ads with your own models",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "main": "app/electron/main.cjs",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "build:ui": "npm --prefix app/ui run build",
+    "start": "node scripts/start.mjs",
+    "test": "node scripts/run-core.mjs -m pytest -q",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "electron": "^45.3.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "org.addmixer.app",
+    "productName": "add-mixer",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "app/electron/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "core/addmixer",
+        "to": "addmixer/core/addmixer",
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**"
+        ]
+      },
+      {
+        "from": "data",
+        "to": "addmixer/data"
+      },
+      {
+        "from": "modules",
+        "to": "addmixer/modules",
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**"
+        ]
+      },
+      {
+        "from": "app/ui/dist",
+        "to": "addmixer/app/ui/dist"
+      },
+      {
+        "from": "build/python",
+        "to": "python"
+      },
+      {
+        "from": "build/site-packages",
+        "to": "site-packages"
+      },
+      {
+        "from": "build/bin",
+        "to": "bin"
+      },
+      {
+        "from": "build/licenses",
+        "to": "licenses"
+      }
+    ],
+    "linux": {
+      "target": [
+        "deb"
+      ],
+      "category": "Graphics",
+      "synopsis": "Local program for making image and video ads with your own models",
+      "maintainer": "Fire of Roots <info@fireofroots.co.uk>"
+    }
+  },
+  "homepage": "https://github.com/Jaro1910/add-mixer",
+  "author": {
+    "name": "Fire of Roots",
+    "email": "info@fireofroots.co.uk"
+  }
+}

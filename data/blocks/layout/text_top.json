@@ -1,0 +1,55 @@
+{
+ "id": "text_top",
+ "kind": "layout",
+ "name": {
+  "en": "Text at the top",
+  "pl": "Tekst na górze"
+ },
+ "text": {
+  "tall": {
+   "x": 0.06,
+   "y": 0.08,
+   "w": 0.88,
+   "h": 0.22,
+   "font": 0.075,
+   "align": "center",
+   "valign": "middle"
+  },
+  "square": {
+   "x": 0.06,
+   "y": 0.07,
+   "w": 0.88,
+   "h": 0.24,
+   "font": 0.075,
+   "align": "center",
+   "valign": "middle"
+  },
+  "wide": {
+   "x": 0.06,
+   "y": 0.07,
+   "w": 0.88,
+   "h": 0.28,
+   "font": 0.085,
+   "align": "center",
+   "valign": "middle"
+  },
+  "banner_wide": {
+   "x": 0.03,
+   "y": 0.1,
+   "w": 0.55,
+   "h": 0.8,
+   "font": 0.3,
+   "align": "left",
+   "valign": "middle"
+  },
+  "banner_tall": {
+   "x": 0.06,
+   "y": 0.05,
+   "w": 0.88,
+   "h": 0.28,
+   "font": 0.12,
+   "align": "center",
+   "valign": "middle"
+  }
+ }
+}

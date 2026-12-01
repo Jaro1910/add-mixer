@@ -1,0 +1,35 @@
+{
+ "id": "finance",
+ "vocabulary": [
+  "account",
+  "cover",
+  "rate",
+  "instalment",
+  "offer",
+  "terms",
+  "security"
+ ],
+ "arguments": [
+  "what need it answers",
+  "conditions exactly as in the product card",
+  "how to apply",
+  "who can use it"
+ ],
+ "tone": "calm, precise, no pressure",
+ "visual_style": "everyday life situations, clean graphics, readable numbers, restrained colours",
+ "calls_to_action": [
+  "Check the terms",
+  "Calculate your offer",
+  "Apply online"
+ ],
+ "forbidden_promises": [
+  "guaranteed profit or approval",
+  "rates, fees or amounts not in the product card",
+  "hiding risks or conditions that the product card states",
+  "urgency pressure"
+ ],
+ "examples": [
+  "The fee is written here, in full: no other charges. Compare it with what you pay now.",
+  "Apply online in ten minutes. You see every condition before you sign."
+ ]
+}

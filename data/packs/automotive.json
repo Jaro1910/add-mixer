@@ -1,0 +1,34 @@
+{
+ "id": "automotive",
+ "vocabulary": [
+  "drive",
+  "engine",
+  "range",
+  "safety",
+  "comfort",
+  "service",
+  "equipment"
+ ],
+ "arguments": [
+  "what it gives the driver every day",
+  "parameters and equipment from the product card",
+  "service, warranty or financing only if in the card",
+  "fit: which models"
+ ],
+ "tone": "confident, concrete",
+ "visual_style": "dynamic shots on the road or a clean studio, details of interior and equipment",
+ "calls_to_action": [
+  "Book a test drive",
+  "Check availability",
+  "Ask for an offer"
+ ],
+ "forbidden_promises": [
+  "fuel use, range, power or emissions not in the product card",
+  "financing terms not in the product card",
+  "safety ratings without a source"
+ ],
+ "examples": [
+  "Fitted in twenty minutes with the tools you already have. The fitting kit is in the box.",
+  "Grip in the rain, quiet on the motorway. Check your size and see the price."
+ ]
+}

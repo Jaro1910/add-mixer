@@ -1,0 +1,95 @@
+{
+ "id": "kids_fairytale",
+ "name": {
+  "en": "Fairytale",
+  "pl": "Bajka"
+ },
+ "category": "kids",
+ "photos": "brand_story",
+ "colors": {
+  "bg": "#3a2d7d",
+  "bg2": "#8a6fd1",
+  "ink": "#fff7d6",
+  "accent": "#ffc8dd",
+  "on_accent": "#3a2d7d"
+ },
+ "fonts": {
+  "head": "Fredoka Variable",
+  "sub": "Caveat Variable"
+ },
+ "base": {
+  "background": "radial-gradient(circle, #fff7d6 1.5px, transparent 2.5px) 0 0 / 140px 140px, radial-gradient(circle, #fff7d6 1px, transparent 2px) 70px 50px / 140px 140px, linear-gradient(180deg, {bg}, {bg2})",
+  "scrim": "linear-gradient(to top, {bg}e6 0%, {bg}66 50%, {bg}80 100%)",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 600,
+   "color": "{ink}",
+   "lineHeight": 1.1,
+   "shadow": "0 0 0.5em #fff7d680, 0 0.03em 0.3em {bg}",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{accent}",
+    "size": 0.75,
+    "gap": 0.2,
+    "lineHeight": 1.1
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.0
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 1.3,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0,
+     "shadow": "0 0 0.9em {accent}"
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.25
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

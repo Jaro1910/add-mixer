@@ -1,0 +1,33 @@
+{
+ "id": "culture",
+ "vocabulary": [
+  "story",
+  "author",
+  "premiere",
+  "edition",
+  "stage",
+  "exhibition",
+  "chapter"
+ ],
+ "arguments": [
+  "what it is about, without spoilers",
+  "author, performers or publisher from the product card",
+  "for whom",
+  "where and when, if in the card"
+ ],
+ "tone": "evocative, intelligent, short",
+ "visual_style": "cover or poster, atmospheric details, typography as part of the image",
+ "calls_to_action": [
+  "Read it",
+  "Book a seat",
+  "See the programme"
+ ],
+ "forbidden_promises": [
+  "awards, reviews or quotes not in the sources",
+  "dates and places not in the product card"
+ ],
+ "examples": [
+  "A story about two sisters and one summer that changed both. Three hundred pages you will not put down.",
+  "Premiere on Friday, six evenings only. Seats in the front rows go first."
+ ]
+}

@@ -1,0 +1,26 @@
+# Test module (atrapa). Loads no model; see ../_dummy_common/server.py.
+id: dummy_image
+name: "Dummy image generator"
+version: 0.1.0
+roles: [image]
+environment:
+  python: "3.12"        # stage 1: runs on the core's interpreter, standard library only
+  packages: []
+weights: []
+requirements:
+  vram_mb: 14000       # simulated, so the GPU manager has something to schedule
+  disk_mb: 0
+questions: []
+start:
+  command: ["{python}", "{module_dir}/../_dummy_common/server.py", "--id", "dummy_image", "--roles", "image", "--port", "{port}"]
+test:
+  role: image
+  params: {"prompt": "test", "width": 256, "height": 256}
+capabilities: {max_resolution: 1792, min_side: 512, side_multiple: 32, lora: true, lora_family: dummy, image_edit: true}  # the same limits as a real model, so sizing is exercised
+prompt_profile:
+  style: description
+  language: en
+  negative: "text, blurry"
+  edit_negative: "blurry"
+  edit_rules:
+  - "Name the thing from the picture, then the place."

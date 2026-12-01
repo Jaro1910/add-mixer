@@ -1,0 +1,101 @@
+{
+ "id": "holiday_christmas",
+ "name": {
+  "en": "Christmas",
+  "pl": "Boże Narodzenie"
+ },
+ "category": "holiday",
+ "photos": "announcement",
+ "colors": {
+  "bg": "#7a1020",
+  "bg2": "#b3182d",
+  "ink": "#fff8ea",
+  "accent": "#e9c46a",
+  "on_accent": "#7a1020"
+ },
+ "fonts": {
+  "head": "DM Serif Display",
+  "sub": "Dancing Script Variable"
+ },
+ "base": {
+  "background": "radial-gradient(circle, #ffffffb3 2px, transparent 3px) 0 0 / 120px 120px, radial-gradient(circle, #ffffff80 1.5px, transparent 2.5px) 60px 40px / 120px 120px, radial-gradient(circle at 50% 30%, {bg2}, {bg})",
+  "scrim": "linear-gradient(to top, {bg}e6 0%, {bg}66 55%, {bg}80 100%)",
+  "frame": {
+   "color": "{accent}",
+   "width": 0.003,
+   "margin": 0.035
+  },
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 400,
+   "color": "{ink}",
+   "lineHeight": 1.08,
+   "scale": 1.1,
+   "shadow": "0 0.02em 0.35em #000000b3",
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 700,
+    "color": "{accent}",
+    "size": 0.66,
+    "gap": 0.15,
+    "lineHeight": 1.1
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 2.1
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.85,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{accent}",
+     "radius": 1.3,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    }
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 1.35,
+    "shadow": "none"
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}

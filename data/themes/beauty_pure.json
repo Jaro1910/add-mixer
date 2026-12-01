@@ -1,0 +1,111 @@
+{
+ "id": "beauty_pure",
+ "name": {
+  "en": "Pure",
+  "pl": "Czystość"
+ },
+ "category": "beauty",
+ "photos": "product_banner",
+ "colors": {
+  "bg": "#ffffff",
+  "bg2": "#f1f1f1",
+  "ink": "#1a1a1a",
+  "accent": "#c8a27a",
+  "on_accent": "#ffffff"
+ },
+ "fonts": {
+  "head": "Inter Variable",
+  "sub": "Playfair Display Variable"
+ },
+ "base": {
+  "background": "linear-gradient(180deg, {bg}, {bg2})",
+  "text": {
+   "fontFamily": "{head}",
+   "fontWeight": 500,
+   "color": "{ink}",
+   "uppercase": true,
+   "letterSpacing": 0.26,
+   "lineHeight": 1.5,
+   "scale": 0.6,
+   "shadow": "none",
+   "plate": {
+    "fill": "#fffffff2",
+    "border": "1px solid {ink}",
+    "pad": [
+     1.4,
+     1.1
+    ]
+   },
+   "sub": {
+    "fontFamily": "{sub}",
+    "fontWeight": 400,
+    "color": "{accent}",
+    "size": 1.0,
+    "gap": 0.2,
+    "lineHeight": 1.3,
+    "italic": true,
+    "uppercase": false,
+    "letterSpacing": 0
+   },
+   "mark": {
+    "color": "{accent}"
+   }
+  }
+ },
+ "scenes": {
+  "price": {
+   "text": {
+    "scale": 1.3,
+    "letterSpacing": 0.06,
+    "fontWeight": 700
+   }
+  },
+  "cta": {
+   "text": {
+    "shade": null,
+    "scale": 0.45,
+    "color": "{on_accent}",
+    "shadow": "none",
+    "rule": null,
+    "stroke": null,
+    "plate": {
+     "fill": "{ink}",
+     "radius": 0,
+     "pad": [
+      1.1,
+      0.5
+     ],
+     "full": false,
+     "bleed": false,
+     "blur": 0
+    },
+    "sub": {
+     "color": "{on_accent}",
+     "gap": 0.2
+    },
+    "mark": {
+     "color": "{on_accent}",
+     "fill": null,
+     "underline": null
+    },
+    "fontWeight": 600
+   }
+  },
+  "plain": {
+   "text": {
+    "scale": 0.8,
+    "plate": null
+   }
+  },
+  "benefits": {
+   "text": {
+    "sub": null
+   }
+  },
+  "steps": {
+   "text": {
+    "sub": null
+   }
+  }
+ }
+}
