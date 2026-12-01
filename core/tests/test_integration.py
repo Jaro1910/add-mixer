@@ -216,6 +216,8 @@ def test_text_cards_from_sources_to_script(tmp_path):
             photo.write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 8, 8, 8, 2, 0, 0, 0))
                               + chunk(b"IDAT", zlib.compress(raw)) + chunk(b"IEND", b""))
             img = core.add_source_file(p, "photo.png", [photo.read_bytes()])
+            framed = (await core.crop_source(p, img["path"], 0.5, 0, 0.5, 1))["path"]   # the right half of the 8x8 photo
+            assert struct.unpack(">II", (p.root / framed).read_bytes()[16:24]) == (4, 8)
             srt = core.add_source_file(p, "napisy.srt", ["1\n00:00:01,000 --> 00:00:02,000\nRama z aluminium\n".encode()])
             assert img["kind"] == "image" and srt["kind"] == "srt" and (p.root / img["path"]).is_file()
             import io, zipfile

@@ -128,7 +128,8 @@ function content(layer: Layer, box: Box, size: string, url: (path: string) => st
         border: plate?.border, backdropFilter: plate?.blur ? `blur(${plate.blur}em)` : undefined,
         // a band across the whole page: the plate's colour is carried sideways past the text box
         boxShadow: plate?.bleed ? `0 0 0 4000px ${plate.fill}` : plate?.shadow, clipPath: plate?.bleed ? "inset(0 -4000px)" : undefined,
-        borderLeft: rule?.side === "left" ? `${rule.size}em solid ${rule.color}` : undefined, paddingLeft: rule?.side === "left" ? "0.45em" : undefined,
+        // only when there is such a line: an empty borderLeft would take the left side off the plate's own border
+        ...(rule?.side === "left" ? { borderLeft: `${rule.size}em solid ${rule.color}`, paddingLeft: "0.45em" } : {}),
       }}>
         {st.shade && (() => {
           // Nothing of the shade above the text: it starts from nothing at the edge of the text (its accent line)

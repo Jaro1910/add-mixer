@@ -658,10 +658,12 @@ async def voiceover(ctx: TaskContext) -> list[Item]:
     texts = ctx.params.get("texts") or {}
     # A speech model that makes a voice from a description (SPEC 11): one voice for the whole ad. The first recording
     # is made from the description; the others take that recording as their sample, each with its own tone.
+    # A model that keeps the voice by its description alone (`voice_design_only`) gets the description every time.
     caps = ctx.capabilities("tts")
     described = "" if voice or not caps.get("voice_design") else str(script_data.get("voice") or "").strip()
+    sampled = bool(described) and not caps.get("voice_design_only")
     anchor: Path | None = None
-    if described and ctx.item_id is not None and ctx.current_version():   # one scene again: the voice of the others stays
+    if sampled and ctx.item_id is not None and ctx.current_version():   # one scene again: the voice of the others stays
         other = next((it for it in ctx.current_version().items if it.id != ctx.item_id and it.files), None)
         anchor = ctx.project.root / other.files[0].path if other else None
     items = []
@@ -685,7 +687,7 @@ async def voiceover(ctx: TaskContext) -> list[Item]:
         if audio is None:
             raise AppError("module_error", "the TTS module returned no audio")
         path = ctx.project.root / audio.path
-        if described and anchor is None:
+        if sampled and anchor is None:
             anchor = path
         duration = await audio_seconds(path)
         words: list[dict] = []

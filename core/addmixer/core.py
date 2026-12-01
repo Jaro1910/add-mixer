@@ -19,7 +19,8 @@ from .runner import Runner
 from .storage import read_json, write_json
 
 DEFAULT_SETTINGS = {"language": "en", "ui_mode": "simple", "active_modules": {}, "gpu_assignment": {},
-                    "storage_dir": None, "profiles": {}, "module_folders": {}, "module_gpus": {}}
+                    "storage_dir": None, "profiles": {}, "module_folders": {}, "module_gpus": {},
+                    "api_previous": {}}
 
 
 class Core:
@@ -333,6 +334,48 @@ class Core:
         self.emit({"type": "settings"})
         return {k: v for k, v in entry.items() if k != "api_key"}
 
+    # ---- a role served by a provider's API (decisions 75, 76)
+    def api_view(self) -> dict:
+        from .registry import api_providers
+        chosen = {e["roles"][0]: {"provider": e["provider"], "model": e["model"]}
+                  for e in read_json(self.home / "endpoints.json", []) if e.get("kind") == "api"}
+        return {"providers": {role: [{"id": x["id"], "name": x["name"], "model": x.get("model", "")} for x in spec["providers"]]
+                              for role, spec in api_providers().items()}, "chosen": chosen}
+
+    async def set_api(self, role: str, provider: str, model: str, api_key: str) -> None:
+        """Serve a role with a provider's model. The key is kept in endpoints.json in the user data folder, which
+        only the user can read; an empty key keeps the one already stored for this provider."""
+        from .registry import api_providers
+        if not any(x["id"] == provider for x in (api_providers().get(role) or {}).get("providers") or []):
+            raise AppError("api_provider_unknown", provider, role=role)
+        mid, path, model = f"api_{role}", self.home / "endpoints.json", model.strip()
+        entries = read_json(path, [])
+        old = next((e for e in entries if e["id"] == mid), None)
+        key = api_key.strip() or (old["api_key"] if old and old["provider"] == provider else "")
+        if not model or not key:
+            raise AppError("api_incomplete", role, role=role)
+        await self.gpu.unload(mid)
+        await self.runner.stop(mid)   # it starts again with the new model and key
+        write_json(path, [e for e in entries if e["id"] != mid]
+                   + [{"id": mid, "kind": "api", "roles": [role], "provider": provider, "model": model, "api_key": key}])
+        self.registry.scan()
+        active = self.settings["active_modules"].get(role)
+        changes = {"active_modules": {**self.settings["active_modules"], role: mid}}
+        if active != mid:
+            changes["api_previous"] = {**self.settings["api_previous"], role: active}
+        self.update_settings(changes)
+
+    async def clear_api(self, role: str) -> None:
+        """Back to the model the role had before the API was switched on."""
+        mid, path = f"api_{role}", self.home / "endpoints.json"
+        await self.gpu.unload(mid)
+        await self.runner.stop(mid)
+        write_json(path, [e for e in read_json(path, []) if e["id"] != mid])
+        self.registry.scan()
+        previous = dict(self.settings["api_previous"])
+        active = {**self.settings["active_modules"], role: previous.pop(role, None)}
+        self.update_settings({"active_modules": {r: m for r, m in active.items() if m}, "api_previous": previous})
+
     @staticmethod
     async def _ollama_has_vision(url: str, model: str) -> bool:
         import httpx
@@ -590,6 +633,20 @@ class Core:
             for chunk in chunks:
                 f.write(chunk)
         return {"id": entry_id, "kind": kind, "name": Path(name).name, "path": rel}
+
+    async def crop_source(self, project: Project, rel: str, x: float, y: float, w: float, h: float) -> dict:
+        """The part of a source photo the user framed (fractions of its sides), as a file of its own next to the
+        original; the later cards get this file."""
+        from .tasks import _ffmpeg
+        src = project.resolve_file(rel)
+        x, y = min(max(x, 0.0), 0.98), min(max(y, 0.0), 0.98)
+        w, h = min(max(w, 0.02), 1 - x), min(max(h, 0.02), 1 - y)
+        out = f"sources/crops/{src.stem}_{round(x * 1000)}_{round(y * 1000)}_{round(w * 1000)}_{round(h * 1000)}.png"
+        dest = project.root / out
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if not await _ffmpeg(["-i", str(src), "-vf", f"crop=iw*{w}:ih*{h}:iw*{x}:ih*{y}", "-frames:v", "1", str(dest)]):
+            raise AppError("source_unsupported", rel, name=src.name)
+        return {"path": out}
 
     # ---- running cards
     def run_card(self, project: Project, card_id: str, user_params: dict | None = None,

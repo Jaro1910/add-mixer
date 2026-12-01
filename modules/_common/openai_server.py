@@ -77,8 +77,9 @@ def run(task):
             content += suffix
         else:
             content[0]["text"] += suffix
-    body = {"model": state["model"], "messages": [{"role": "user", "content": content}], "stream": True,
-            "seed": int(p["seed"]) % 2**31}
+    body = {"model": state["model"], "messages": [{"role": "user", "content": content}], "stream": True}
+    if not state["hosted"]:   # providers' APIs differ in the extra fields they accept
+        body["seed"] = int(p["seed"]) % 2**31
     if p.get("temperature") is not None:
         body["temperature"] = float(p["temperature"])
     # Structured output differs between servers: try the strict form first, then weaker ones.
@@ -128,8 +129,9 @@ def main() -> None:
     ap.add_argument("--url", required=True, help="base address, the one that has /chat/completions under it")
     ap.add_argument("--model", required=True)
     ap.add_argument("--roles", default="llm")
+    ap.add_argument("--hosted", action="store_true", help="a provider's API, not the user's own server")
     a = ap.parse_args()
-    state.update(base=a.url.rstrip("/"), model=a.model, key=os.environ.get("ADDMIXER_API_KEY", ""))
+    state.update(base=a.url.rstrip("/"), model=a.model, key=os.environ.get("ADDMIXER_API_KEY", ""), hosted=a.hosted)
     roles = a.roles.split(",")
     caps = {"llm": {"schema": True}, "vision": {"video_frames": False}}
     nothing = lambda: None  # noqa: E731  the server manages its own memory

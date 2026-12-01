@@ -57,7 +57,9 @@ export interface SystemScan {
 }
 export interface Modules { modules: ModuleRow[]; active: Record<string, string | null>; problems: { path: string; detail: string }[]; profiles: Record<string, Record<string, string>> }
 
-export interface SourceEntry { id: string; kind: "url" | "image" | "video" | "audio" | "pdf" | "srt" | "text"; name: string; path?: string; url?: string; transcribe?: boolean; cutout?: boolean }
+export interface SourceEntry { id: string; kind: "url" | "image" | "video" | "audio" | "pdf" | "srt" | "text"; name: string; path?: string; url?: string; transcribe?: boolean; cutout?: boolean;
+  /** a framed photo: `path` is the framed file, `original` the whole photo, `crop` the frame in fractions of its sides */
+  original?: string; crop?: { x: number; y: number; w: number; h: number } }
 export interface Lists {
   sizes: { id: string; ratio: string | null }[];
   industries: { id: string; name: Text }[];

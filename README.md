@@ -4,8 +4,8 @@
 
 add-mixer takes what you have about a product (photos, recordings, a description, a link to the shop) and leads you
 card by card to a finished ad: script, voice-over, subtitles, pictures, video clips, music, layout and export.
-Everything runs locally. Nothing is sent to a cloud, and no model is built into the program: you connect the models
-you want.
+Everything runs locally and no model is built into the program: you connect the models you want. Nothing is sent
+to a cloud unless you switch a step to a provider's API yourself.
 
 ![Themes: every theme is shown as a strip of scenes](docs/images/themes.jpg)
 
@@ -60,6 +60,24 @@ already have the weights or a working environment, you point the installer at th
 | Upscaling | SeedVR2 through ComfyUI | Apache 2.0 |
 
 Every role can be given another model: see [docs/modules.md](docs/modules.md).
+
+### Models through an API
+
+Any role can be served by a provider's model instead of a local one. On the "Models" screen tick "API" next to the
+role, choose the provider, type the model's name and your API key. Unticking it brings the local model back.
+
+| Role | Providers |
+|---|---|
+| Language and vision | OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, Mistral, Cerebras, NVIDIA NIM |
+| Pictures and editing from a reference | OpenAI, Google, fal.ai, Replicate |
+| Text to speech | ElevenLabs, OpenAI |
+| Transcription | OpenAI, Groq, ElevenLabs |
+| Video | fal.ai, Replicate, Google |
+| Music | ElevenLabs, fal.ai |
+| Background removal, upscaling | fal.ai, Replicate |
+
+With API on, what that step works on (texts, pictures, recordings) is sent to the provider, and the provider
+charges for it. The key is kept in `endpoints.json` in the user data folder, readable only by you.
 
 **Check the licence of each model yourself before commercial use.** The program shows the licence of a model before
 installing it, but it is your responsibility. In particular the weights of Qwen-Image 2.1 are under a non-commercial

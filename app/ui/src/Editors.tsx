@@ -141,6 +141,16 @@ export function SourcesEditor({ pid, value, onChange }: { pid: string; value: So
     setUrl("");
   };
   const remove = (id: string) => onChange({ ...value, entries: value.entries.filter((e) => e.id !== id) });
+  const [framing, setFraming] = useState<SourceEntry | null>(null);
+  const frame = async (e: SourceEntry, crop: Rect | null) => {
+    setFraming(null);
+    const original = e.original ?? e.path!;
+    const { original: _o, crop: _c, ...rest } = e;
+    const made = crop && await guard(() => api<{ path: string }>("POST", `/projects/${pid}/sources/crop`, { path: original, ...crop }));
+    if (crop && !made) return;
+    const next: SourceEntry = made ? { ...rest, path: made.path, original, crop: crop! } : { ...rest, path: original };
+    onChange({ ...latest.current, entries: latest.current.entries.map((x) => (x.id === e.id ? next : x)) });
+  };
 
   return (
     <div className="sources">
@@ -185,11 +195,51 @@ export function SourcesEditor({ pid, value, onChange }: { pid: string; value: So
                   {t("sources.cutout")}
                 </label>
               )}
+              {e.kind === "image" && e.path && <button type="button" title={t("sources.frameHint")} onClick={() => setFraming(e)}>{t(e.crop ? "sources.framed" : "sources.frame")}</button>}
               <button type="button" onClick={() => remove(e.id)}>{t("sources.remove")}</button>
             </li>
           ))}
         </ul>
       )}
+      {framing && <FrameDialog src={fileUrl(pid, framing.original ?? framing.path!)} start={framing.crop ?? null}
+        onDone={(crop) => void frame(framing, crop)} onClose={() => setFraming(null)} />}
+    </div>
+  );
+}
+
+interface Rect { x: number; y: number; w: number; h: number }
+
+/** The user drags a rectangle over the photo: the part of it that is used from now on. */
+function FrameDialog({ src, start, onDone, onClose }: { src: string; start: Rect | null; onDone: (crop: Rect | null) => void; onClose: () => void }) {
+  const { t } = useTranslation();
+  const [rect, setRect] = useState<Rect | null>(start);
+  const from = useRef<{ x: number; y: number } | null>(null);
+  const at = (ev: React.PointerEvent<HTMLDivElement>) => {
+    const b = ev.currentTarget.getBoundingClientRect();
+    return { x: Math.min(1, Math.max(0, (ev.clientX - b.left) / b.width)), y: Math.min(1, Math.max(0, (ev.clientY - b.top) / b.height)) };
+  };
+  const pct = (n: number) => `${n * 100}%`;
+  return (
+    <div className="modal-back" onClick={onClose}>
+      <div className="modal" onClick={(ev) => ev.stopPropagation()}>
+        <p>{t("sources.frameHint")}</p>
+        <div className="frame-pick"
+          onPointerDown={(ev) => { ev.currentTarget.setPointerCapture(ev.pointerId); from.current = at(ev); setRect(null); }}
+          onPointerMove={(ev) => {
+            if (!from.current) return;
+            const a = from.current, b = at(ev);
+            setRect({ x: Math.min(a.x, b.x), y: Math.min(a.y, b.y), w: Math.abs(a.x - b.x), h: Math.abs(a.y - b.y) });
+          }}
+          onPointerUp={() => { from.current = null; }}>
+          <img src={src} alt="" draggable={false} />
+          {rect && <div className="frame-rect" style={{ left: pct(rect.x), top: pct(rect.y), width: pct(rect.w), height: pct(rect.h) }} />}
+        </div>
+        <div className="row">
+          <button type="button" className="primary" disabled={!rect || rect.w < 0.02 || rect.h < 0.02} onClick={() => onDone(rect)}>{t("sources.frameUse")}</button>
+          <button type="button" onClick={() => onDone(null)}>{t("sources.frameWhole")}</button>
+          <button type="button" onClick={onClose}>{t("card.cancel")}</button>
+        </div>
+      </div>
     </div>
   );
 }

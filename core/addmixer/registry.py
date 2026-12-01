@@ -100,9 +100,18 @@ class ModuleInfo(BaseModel):
     manifest: Manifest
     dir: str
     endpoint: str | None = None  # set for "own HTTP endpoint": the model itself is run by the user, not by us
-    endpoint_kind: str = "addmixer"   # addmixer (speaks the contract itself) | openai | ollama
+    endpoint_kind: str = "addmixer"   # addmixer (speaks the contract itself) | openai | ollama | api (a provider's API)
     endpoint_model: str | None = None
     gpu_choice: bool = False          # the user picks the cards for this model (requirements.whole_gpus)
+
+
+BRIDGES = Path(__file__).resolve().parents[2] / "modules" / "_common"
+
+
+def api_providers() -> dict:
+    """Providers whose API can serve a role, with what the program knows about writing for them."""
+    import json
+    return json.loads((BRIDGES / "api_providers.json").read_text(encoding="utf-8"))
 
 
 class Registry:
@@ -141,9 +150,12 @@ class Registry:
 
         if self.endpoints_file and self.endpoints_file.is_file():
             import json
-            bridges = Path(__file__).resolve().parents[2] / "modules" / "_common"
+            bridges = BRIDGES
             for e in json.loads(self.endpoints_file.read_text(encoding="utf-8")):
                 kind = e.get("kind", "addmixer")
+                if kind == "api":
+                    self._api_entry(e)
+                    continue
                 # A server in the OpenAI or Ollama format gets a small local translator that speaks the contract.
                 if kind == "openai":
                     start = Start(command=["{python}", str(bridges / "openai_server.py"), "--port", "{port}",
@@ -164,6 +176,32 @@ class Registry:
                                         "expected_tokens": 40}} if start.command else None)
                 self.modules[manifest.id] = ModuleInfo(manifest=manifest, dir=str(bridges) if start.command else "",
                                                        endpoint=e["url"], endpoint_kind=kind, endpoint_model=e.get("model"))
+
+    def _api_entry(self, e: dict) -> None:
+        """A role served by a provider's API: a small local translator speaks the contract for it."""
+        import json
+        role = e["roles"][0]
+        spec = api_providers().get(role) or {}
+        provider = next((x for x in spec.get("providers") or [] if x["id"] == e["provider"]), None)
+        if provider is None:
+            self.problems.append({"path": str(self.endpoints_file), "detail": f"unknown provider '{e['provider']}' for {role}"})
+            return
+        capabilities = {**(spec.get("capabilities") or {}), **(provider.get("capabilities") or {})}
+        if provider.get("url"):   # chat in the OpenAI format
+            command = ["{python}", str(BRIDGES / "openai_server.py"), "--port", "{port}", "--id", e["id"], "--url",
+                       provider["url"], "--model", e["model"], "--roles", role, "--hosted"]
+        else:
+            command = ["{python}", str(BRIDGES / "api_server.py"), "--port", "{port}", "--id", e["id"], "--provider",
+                       provider["id"], "--role", role, "--model", e["model"], "--capabilities",
+                       json.dumps(capabilities).replace("{", "{{").replace("}", "}}")]   # the runner fills {names} in
+        manifest = Manifest(
+            id=e["id"], name=f"{provider['name']}: {e['model']}", roles=[role], capabilities=capabilities,
+            start=Start(command=command, env={"ADDMIXER_API_KEY": e.get("api_key", "")}),
+            prompt_profile={**(spec.get("prompt_profile") or {}), **(provider.get("prompt_profile") or {})},
+            test={"role": "llm", "params": {"instruction": "Reply with one short sentence: what is a bicycle?",
+                                            "expected_tokens": 40}} if role == "llm" else None)
+        self.modules[manifest.id] = ModuleInfo(manifest=manifest, dir=str(BRIDGES), endpoint=provider["name"],
+                                               endpoint_kind="api", endpoint_model=e["model"])
 
     def _variants(self, base: Manifest) -> list[Manifest]:
         import fnmatch

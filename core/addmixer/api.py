@@ -62,6 +62,20 @@ class AddEndpoint(BaseModel):
     vision: bool = False
 
 
+class ApiModel(BaseModel):
+    provider: str
+    model: str
+    api_key: str = ""
+
+
+class SourceCrop(BaseModel):
+    path: str
+    x: float
+    y: float
+    w: float
+    h: float
+
+
 class SceneDoc(BaseModel):
     doc: dict[str, Any]
     history: dict[str, Any] | None = None
@@ -215,6 +229,10 @@ def create_app(core: Core | None = None, token: str | None = None, on_ready=None
         p = C().project(pid)
         body = await request.body()
         return C().add_source_file(p, name, [body])
+
+    @app.post("/api/projects/{pid}/sources/crop")
+    async def crop_source(pid: str, body: SourceCrop):
+        return await C().crop_source(C().project(pid), body.path, body.x, body.y, body.w, body.h)
 
     # ---- editor and export (scene.py)
     def _inputs(p, cid: str) -> dict:
@@ -564,6 +582,20 @@ def create_app(core: Core | None = None, token: str | None = None, on_ready=None
     async def set_module_gpus(module_id: str, body: ModuleGpus):
         await C().set_module_gpus(module_id, body.gpus)
         return C().modules_view()
+
+    @app.get("/api/api-models")
+    async def api_models():
+        return C().api_view()
+
+    @app.put("/api/api-models/{role}")
+    async def set_api_model(role: str, body: ApiModel):
+        await C().set_api(role, body.provider, body.model, body.api_key)
+        return C().api_view()
+
+    @app.delete("/api/api-models/{role}")
+    async def clear_api_model(role: str):
+        await C().clear_api(role)
+        return C().api_view()
 
     @app.post("/api/endpoints/probe")
     async def probe_endpoint(body: ProbeEndpoint):

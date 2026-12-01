@@ -149,6 +149,43 @@ function RemoveDialog({ module, onClose }: { module: ModuleRow; onClose: () => v
   );
 }
 
+interface ApiModels { providers: Record<string, { id: string; name: string; model: string }[]>; chosen: Record<string, { provider: string; model: string }> }
+
+/** A role served by a provider's API instead of a model on this computer: provider, model name, key. */
+function ApiRole({ role, view, onChange }: { role: string; view: ApiModels; onChange: (v: ApiModels) => void }) {
+  const { t } = useTranslation();
+  const { guard, refreshSide } = useStore();
+  const providers = view.providers[role] ?? [], chosen = view.chosen[role];
+  const [on, setOn] = useState(Boolean(chosen));
+  const [provider, setProvider] = useState(chosen?.provider ?? providers[0]?.id ?? "");
+  const [model, setModel] = useState(chosen?.model ?? "");
+  const [key, setKey] = useState("");
+  const done = (v?: ApiModels) => { if (v) { onChange(v); setKey(""); void refreshSide(); } };
+  const toggle = (next: boolean) => {
+    setOn(next);
+    if (!next && chosen) void guard(() => api<ApiModels>("DELETE", `/api-models/${role}`)).then(done);
+  };
+  if (providers.length === 0) return null;
+  const kept = chosen?.provider === provider;
+  return (
+    <div className="api-role">
+      <label className="check"><input type="checkbox" checked={on} onChange={(e) => toggle(e.target.checked)} />{t("models.api")}</label>
+      {on && (
+        <form className="row" onSubmit={(e) => { e.preventDefault(); void guard(() => api<ApiModels>("PUT", `/api-models/${role}`, { provider, model, api_key: key })).then(done); }}>
+          <select value={provider} aria-label={t("models.apiProvider")} onChange={(e) => setProvider(e.target.value)}>
+            {providers.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+          </select>
+          <input className="grow" value={model} aria-label={t("models.apiModel")}
+            placeholder={providers.find((p) => p.id === provider)?.model || t("models.apiModel")} onChange={(e) => setModel(e.target.value)} />
+          <input className="grow" type="password" autoComplete="off" value={key} aria-label={t("models.apiKey")}
+            placeholder={kept ? t("models.apiKeyKept") : t("models.apiKey")} onChange={(e) => setKey(e.target.value)} />
+          <button type="submit" disabled={!model.trim() || (!key.trim() && !kept)}>{t("card.save")}</button>
+        </form>
+      )}
+    </div>
+  );
+}
+
 export default function Models() {
   const { t } = useTranslation();
   const { modules, meta, guard, refreshSide, settings, setSettings, jobs, gpu } = useStore();
@@ -157,6 +194,7 @@ export default function Models() {
   const [removing, setRemoving] = useState<ModuleRow | null>(null);
   const [profile, setProfile] = useState("");
   const [storage, setStorage] = useState<string | null>(null);
+  const [apiModels, setApiModels] = useState<ApiModels | null>(null);
   const emptyEp = { kind: "addmixer", name: "", url: "", vram_mb: 0, model: "", api_key: "", vision: false };
   const [ep, setEp] = useState(emptyEp);
   const [epModels, setEpModels] = useState<string[] | null>(null);
@@ -167,6 +205,7 @@ export default function Models() {
   useEffect(() => {
     rescan();
     void refreshSide();
+    void guard(() => api<ApiModels>("GET", "/api-models")).then((v) => v && setApiModels(v));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -257,10 +296,12 @@ export default function Models() {
         </section>
         <section className="box">
           <h2>{t("models.roles")}</h2>
+          <p className="muted small">{t("models.apiHint")}</p>
           {meta.roles.map((role) => {
             const options = modules.modules.filter((m) => m.roles.includes(role) && m.installed);
             return (
-              <label key={role} className="role-row">
+              <div key={role} className="role">
+              <label className="role-row">
                 <span>{t(`role.${role}`)}</span>
                 {options.length === 0 ? <span className="bad small">{t("models.noneInstalled")}</span> : (
                   <select value={modules.active[role] ?? ""} onChange={(e) => void guard(() => api<Modules>("PUT", `/active/${role}`, { name: e.target.value })).then(setModules)}>
@@ -268,6 +309,8 @@ export default function Models() {
                   </select>
                 )}
               </label>
+              {apiModels && <ApiRole role={role} view={apiModels} onChange={setApiModels} />}
+              </div>
             );
           })}
         </section>
